@@ -1,0 +1,99 @@
+{
+  "purpose": "Held-out evaluation on the supplied patient-disjoint manifest",
+  "split_counts": {
+    "train": 0,
+    "val": 0,
+    "test": 50
+  },
+  "class_names": [
+    "Melanoma",
+    "Basal cell carcinoma",
+    "Squamous cell carcinoma",
+    "Benign melanocytic nevus",
+    "Benign keratosis"
+  ],
+  "holdout": {
+    "accuracy": 0.58,
+    "macro_f1": 0.5868907563025211,
+    "melanoma_recall": 0.6,
+    "loss": 1.5923138093948364,
+    "correct_top1": 29,
+    "correct_top3": 45,
+    "top3_accuracy": 0.9,
+    "confusion_matrix_actual_rows": [
+      [
+        6,
+        0,
+        0,
+        2,
+        2
+      ],
+      [
+        0,
+        6,
+        1,
+        2,
+        1
+      ],
+      [
+        0,
+        1,
+        8,
+        0,
+        1
+      ],
+      [
+        2,
+        0,
+        0,
+        5,
+        3
+      ],
+      [
+        3,
+        0,
+        1,
+        2,
+        4
+      ]
+    ],
+    "per_class": {
+      "Melanoma": {
+        "precision": 0.5454545454545454,
+        "recall": 0.6,
+        "f1": 0.5714285714285714,
+        "support": 10
+      },
+      "Basal cell carcinoma": {
+        "precision": 0.8571428571428571,
+        "recall": 0.6,
+        "f1": 0.7058823529411765,
+        "support": 10
+      },
+      "Squamous cell carcinoma": {
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1": 0.8,
+        "support": 10
+      },
+      "Benign melanocytic nevus": {
+        "precision": 0.45454545454545453,
+        "recall": 0.5,
+        "f1": 0.47619047619047616,
+        "support": 10
+      },
+      "Benign keratosis": {
+        "precision": 0.36363636363636365,
+        "recall": 0.4,
+        "f1": 0.38095238095238093,
+        "support": 10
+      }
+    }
+  },
+  "checkpoint_validation_metrics": {
+    "accuracy": 0.667779632721202,
+    "macro_f1": 0.6648798452465113,
+    "melanoma_recall": 0.6666666666666666
+  },
+  "total_parameters": 11179077
+}

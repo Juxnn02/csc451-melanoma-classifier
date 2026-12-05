@@ -1,0 +1,99 @@
+{
+  "purpose": "Held-out evaluation on the supplied patient-disjoint manifest",
+  "split_counts": {
+    "train": 2782,
+    "val": 599,
+    "test": 615
+  },
+  "class_names": [
+    "Melanoma",
+    "Basal cell carcinoma",
+    "Squamous cell carcinoma",
+    "Benign melanocytic nevus",
+    "Benign keratosis"
+  ],
+  "holdout": {
+    "accuracy": 0.5804878048780487,
+    "macro_f1": 0.5800306274651577,
+    "melanoma_recall": 0.5454545454545454,
+    "loss": 1.3631194122438508,
+    "correct_top1": 357,
+    "correct_top3": 583,
+    "top3_accuracy": 0.9479674796747968,
+    "confusion_matrix_actual_rows": [
+      [
+        72,
+        3,
+        3,
+        49,
+        5
+      ],
+      [
+        10,
+        68,
+        28,
+        5,
+        14
+      ],
+      [
+        2,
+        13,
+        77,
+        2,
+        30
+      ],
+      [
+        28,
+        2,
+        0,
+        80,
+        3
+      ],
+      [
+        12,
+        13,
+        17,
+        19,
+        60
+      ]
+    ],
+    "per_class": {
+      "Melanoma": {
+        "precision": 0.5806451612903226,
+        "recall": 0.5454545454545454,
+        "f1": 0.5625,
+        "support": 132
+      },
+      "Basal cell carcinoma": {
+        "precision": 0.6868686868686869,
+        "recall": 0.544,
+        "f1": 0.6071428571428571,
+        "support": 125
+      },
+      "Squamous cell carcinoma": {
+        "precision": 0.616,
+        "recall": 0.6209677419354839,
+        "f1": 0.6184738955823293,
+        "support": 124
+      },
+      "Benign melanocytic nevus": {
+        "precision": 0.5161290322580645,
+        "recall": 0.7079646017699115,
+        "f1": 0.5970149253731343,
+        "support": 113
+      },
+      "Benign keratosis": {
+        "precision": 0.5357142857142857,
+        "recall": 0.49586776859504134,
+        "f1": 0.5150214592274678,
+        "support": 121
+      }
+    }
+  },
+  "checkpoint_validation_metrics": {
+    "accuracy": 0.6444073455759599,
+    "macro_f1": 0.6406091136654044,
+    "melanoma_recall": 0.6190476190476191
+  },
+  "total_parameters": 11179077
+}

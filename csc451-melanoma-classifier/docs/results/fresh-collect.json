@@ -1,0 +1,25 @@
+{
+  "api_pages_read": 328,
+  "images": 50,
+  "by_source": {
+    "archive, never collected": {
+      "Basal cell carcinoma": 3,
+      "Benign keratosis": 0,
+      "Benign melanocytic nevus": 7,
+      "Melanoma": 10,
+      "Squamous cell carcinoma": 10
+    },
+    "published after the snapshot": {
+      "Basal cell carcinoma": 7,
+      "Benign keratosis": 10,
+      "Benign melanocytic nevus": 3,
+      "Melanoma": 0,
+      "Squamous cell carcinoma": 0
+    }
+  },
+  "licenses": {
+    "CC-BY-NC": 22,
+    "CC-BY": 17,
+    "CC-0": 11
+  }
+}

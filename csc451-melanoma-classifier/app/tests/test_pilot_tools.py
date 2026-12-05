@@ -56,6 +56,17 @@ class HoldoutTests(unittest.TestCase):
         )
         self.assertNotIn("verified_frozen_tensors", report)
 
+    def test_fresh_manifest_writes_per_image_predictions(self):
+        self.write_manifest([row for row in self.rows if row[3] == "test"])
+        predictions = self.root / "predictions.csv"
+        with patch("evaluate.load_model", return_value=OrderedScores()):
+            report = evaluate(self.root / "checkpoint.pt", self.manifest, predictions=predictions, fresh=True)
+        self.assertEqual(report["holdout"]["per_class"]["Melanoma"]["recall"], 1.0)
+        with predictions.open(encoding="utf-8") as stream:
+            rows = list(csv.DictReader(stream))
+        self.assertEqual([row["actual"] for row in rows], [row["predicted"] for row in rows])
+        self.assertEqual(rows[0]["relative_path"], "test-0.png")
+
     def test_requires_test_support_for_each_class_before_loading_checkpoint(self):
         self.write_manifest(self.rows[:-1])
         with patch("evaluate.load_model") as load_model:

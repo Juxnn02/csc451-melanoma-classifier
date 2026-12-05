@@ -1,0 +1,616 @@
+relative_path,actual,predicted,confidence,top3
+images/ISIC_0011627.jpg,Basal cell carcinoma,Benign melanocytic nevus,0.5167,Benign melanocytic nevus 0.517; Benign keratosis 0.365; Melanoma 0.079
+images/ISIC_0011730.jpg,Basal cell carcinoma,Basal cell carcinoma,0.3890,Basal cell carcinoma 0.389; Melanoma 0.317; Benign melanocytic nevus 0.243
+images/ISIC_0012752.jpg,Basal cell carcinoma,Squamous cell carcinoma,0.9993,Squamous cell carcinoma 0.999; Basal cell carcinoma 0.001; Benign keratosis 0.000
+images/ISIC_0013016.jpg,Basal cell carcinoma,Melanoma,0.6282,Melanoma 0.628; Benign melanocytic nevus 0.218; Benign keratosis 0.117
+images/ISIC_0013668.jpg,Basal cell carcinoma,Squamous cell carcinoma,0.9883,Squamous cell carcinoma 0.988; Benign keratosis 0.009; Basal cell carcinoma 0.002
+images/ISIC_0013727.jpg,Basal cell carcinoma,Squamous cell carcinoma,0.8613,Squamous cell carcinoma 0.861; Basal cell carcinoma 0.070; Benign keratosis 0.068
+images/ISIC_0013999.jpg,Basal cell carcinoma,Benign keratosis,0.5745,Benign keratosis 0.574; Squamous cell carcinoma 0.260; Benign melanocytic nevus 0.139
+images/ISIC_0014227.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9489,Basal cell carcinoma 0.949; Squamous cell carcinoma 0.045; Benign keratosis 0.004
+images/ISIC_0014534.jpg,Basal cell carcinoma,Basal cell carcinoma,0.6048,Basal cell carcinoma 0.605; Squamous cell carcinoma 0.378; Benign melanocytic nevus 0.008
+images/ISIC_0024443.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9988,Basal cell carcinoma 0.999; Squamous cell carcinoma 0.001; Benign keratosis 0.000
+images/ISIC_0025584.jpg,Basal cell carcinoma,Benign keratosis,0.6695,Benign keratosis 0.669; Basal cell carcinoma 0.203; Melanoma 0.104
+images/ISIC_0027281.jpg,Basal cell carcinoma,Basal cell carcinoma,0.7735,Basal cell carcinoma 0.773; Melanoma 0.221; Benign melanocytic nevus 0.003
+images/ISIC_0028815.jpg,Basal cell carcinoma,Squamous cell carcinoma,0.9423,Squamous cell carcinoma 0.942; Basal cell carcinoma 0.048; Benign keratosis 0.008
+images/ISIC_0030893.jpg,Basal cell carcinoma,Squamous cell carcinoma,0.8452,Squamous cell carcinoma 0.845; Benign keratosis 0.149; Basal cell carcinoma 0.004
+images/ISIC_0035977.jpg,Basal cell carcinoma,Benign keratosis,0.6343,Benign keratosis 0.634; Squamous cell carcinoma 0.288; Basal cell carcinoma 0.064
+images/ISIC_0053526.jpg,Basal cell carcinoma,Basal cell carcinoma,0.5322,Basal cell carcinoma 0.532; Melanoma 0.387; Benign keratosis 0.077
+images/ISIC_0055098.jpg,Basal cell carcinoma,Basal cell carcinoma,0.7706,Basal cell carcinoma 0.771; Squamous cell carcinoma 0.224; Benign keratosis 0.005
+images/ISIC_0055483.jpg,Basal cell carcinoma,Basal cell carcinoma,0.8959,Basal cell carcinoma 0.896; Benign melanocytic nevus 0.069; Squamous cell carcinoma 0.014
+images/ISIC_0056205.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9837,Basal cell carcinoma 0.984; Benign keratosis 0.013; Benign melanocytic nevus 0.002
+images/ISIC_0056219.jpg,Basal cell carcinoma,Basal cell carcinoma,0.6872,Basal cell carcinoma 0.687; Benign keratosis 0.282; Squamous cell carcinoma 0.029
+images/ISIC_0056731.jpg,Basal cell carcinoma,Basal cell carcinoma,0.5122,Basal cell carcinoma 0.512; Benign keratosis 0.288; Squamous cell carcinoma 0.157
+images/ISIC_0056875.jpg,Basal cell carcinoma,Benign keratosis,0.8313,Benign keratosis 0.831; Basal cell carcinoma 0.104; Squamous cell carcinoma 0.058
+images/ISIC_0056887.jpg,Basal cell carcinoma,Benign keratosis,0.9333,Benign keratosis 0.933; Melanoma 0.047; Basal cell carcinoma 0.020
+images/ISIC_0057439.jpg,Basal cell carcinoma,Squamous cell carcinoma,0.7122,Squamous cell carcinoma 0.712; Benign keratosis 0.285; Basal cell carcinoma 0.002
+images/ISIC_0057504.jpg,Basal cell carcinoma,Basal cell carcinoma,0.7621,Basal cell carcinoma 0.762; Squamous cell carcinoma 0.229; Benign keratosis 0.008
+images/ISIC_0058227.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9956,Basal cell carcinoma 0.996; Squamous cell carcinoma 0.003; Melanoma 0.001
+images/ISIC_0058420.jpg,Basal cell carcinoma,Benign keratosis,0.9961,Benign keratosis 0.996; Benign melanocytic nevus 0.002; Basal cell carcinoma 0.001
+images/ISIC_0058867.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9145,Basal cell carcinoma 0.915; Melanoma 0.031; Benign melanocytic nevus 0.023
+images/ISIC_0058997.jpg,Basal cell carcinoma,Squamous cell carcinoma,0.8226,Squamous cell carcinoma 0.823; Basal cell carcinoma 0.136; Benign keratosis 0.041
+images/ISIC_0059081.jpg,Basal cell carcinoma,Benign keratosis,0.7504,Benign keratosis 0.750; Squamous cell carcinoma 0.226; Basal cell carcinoma 0.023
+images/ISIC_0059912.jpg,Basal cell carcinoma,Benign keratosis,0.8600,Benign keratosis 0.860; Basal cell carcinoma 0.085; Squamous cell carcinoma 0.050
+images/ISIC_0060939.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9461,Basal cell carcinoma 0.946; Benign keratosis 0.043; Squamous cell carcinoma 0.008
+images/ISIC_0061043.jpg,Basal cell carcinoma,Benign keratosis,0.6502,Benign keratosis 0.650; Basal cell carcinoma 0.339; Squamous cell carcinoma 0.010
+images/ISIC_0061907.jpg,Basal cell carcinoma,Benign keratosis,0.5825,Benign keratosis 0.583; Basal cell carcinoma 0.399; Squamous cell carcinoma 0.015
+images/ISIC_0064077.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9922,Basal cell carcinoma 0.992; Squamous cell carcinoma 0.005; Benign keratosis 0.001
+images/ISIC_0064797.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9977,Basal cell carcinoma 0.998; Benign keratosis 0.002; Squamous cell carcinoma 0.000
+images/ISIC_0065594.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9985,Basal cell carcinoma 0.998; Squamous cell carcinoma 0.001; Melanoma 0.000
+images/ISIC_0065785.jpg,Basal cell carcinoma,Basal cell carcinoma,0.6292,Basal cell carcinoma 0.629; Benign keratosis 0.360; Squamous cell carcinoma 0.010
+images/ISIC_0065953.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9425,Basal cell carcinoma 0.943; Squamous cell carcinoma 0.042; Benign keratosis 0.015
+images/ISIC_0066121.jpg,Basal cell carcinoma,Basal cell carcinoma,0.7095,Basal cell carcinoma 0.710; Squamous cell carcinoma 0.188; Benign keratosis 0.102
+images/ISIC_0066460.jpg,Basal cell carcinoma,Squamous cell carcinoma,0.5730,Squamous cell carcinoma 0.573; Basal cell carcinoma 0.409; Benign keratosis 0.018
+images/ISIC_0067778.jpg,Basal cell carcinoma,Basal cell carcinoma,0.7368,Basal cell carcinoma 0.737; Benign keratosis 0.255; Squamous cell carcinoma 0.003
+images/ISIC_0068031.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9572,Basal cell carcinoma 0.957; Benign keratosis 0.041; Squamous cell carcinoma 0.002
+images/ISIC_0069219.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9013,Basal cell carcinoma 0.901; Benign keratosis 0.097; Squamous cell carcinoma 0.001
+images/ISIC_0069433.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9912,Basal cell carcinoma 0.991; Benign keratosis 0.007; Melanoma 0.002
+images/ISIC_0069493.jpg,Basal cell carcinoma,Benign keratosis,0.7032,Benign keratosis 0.703; Basal cell carcinoma 0.295; Melanoma 0.001
+images/ISIC_0069650.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9999,Basal cell carcinoma 1.000; Benign keratosis 0.000; Squamous cell carcinoma 0.000
+images/ISIC_0070625.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9580,Basal cell carcinoma 0.958; Benign keratosis 0.040; Melanoma 0.001
+images/ISIC_0070824.jpg,Basal cell carcinoma,Benign keratosis,0.4651,Benign keratosis 0.465; Basal cell carcinoma 0.271; Squamous cell carcinoma 0.261
+images/ISIC_0070825.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9447,Basal cell carcinoma 0.945; Benign keratosis 0.055; Squamous cell carcinoma 0.001
+images/ISIC_0071113.jpg,Basal cell carcinoma,Squamous cell carcinoma,0.3742,Squamous cell carcinoma 0.374; Basal cell carcinoma 0.343; Melanoma 0.276
+images/ISIC_0072427.jpg,Basal cell carcinoma,Benign keratosis,0.7955,Benign keratosis 0.795; Basal cell carcinoma 0.204; Squamous cell carcinoma 0.000
+images/ISIC_0072480.jpg,Basal cell carcinoma,Benign melanocytic nevus,0.7674,Benign melanocytic nevus 0.767; Basal cell carcinoma 0.124; Melanoma 0.106
+images/ISIC_0413031.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9981,Basal cell carcinoma 0.998; Melanoma 0.002; Benign keratosis 0.000
+images/ISIC_0789847.jpg,Basal cell carcinoma,Basal cell carcinoma,0.6293,Basal cell carcinoma 0.629; Benign keratosis 0.268; Squamous cell carcinoma 0.097
+images/ISIC_0808203.jpg,Basal cell carcinoma,Melanoma,0.8176,Melanoma 0.818; Basal cell carcinoma 0.166; Benign melanocytic nevus 0.011
+images/ISIC_0848988.jpg,Basal cell carcinoma,Squamous cell carcinoma,0.5317,Squamous cell carcinoma 0.532; Basal cell carcinoma 0.446; Benign melanocytic nevus 0.010
+images/ISIC_0913648.jpg,Basal cell carcinoma,Melanoma,0.6691,Melanoma 0.669; Squamous cell carcinoma 0.154; Benign keratosis 0.113
+images/ISIC_1315058.jpg,Basal cell carcinoma,Squamous cell carcinoma,0.8396,Squamous cell carcinoma 0.840; Basal cell carcinoma 0.085; Melanoma 0.070
+images/ISIC_1502467.jpg,Basal cell carcinoma,Squamous cell carcinoma,0.9764,Squamous cell carcinoma 0.976; Benign keratosis 0.019; Basal cell carcinoma 0.003
+images/ISIC_1516153.jpg,Basal cell carcinoma,Melanoma,0.6298,Melanoma 0.630; Basal cell carcinoma 0.347; Benign keratosis 0.016
+images/ISIC_1588157.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9950,Basal cell carcinoma 0.995; Squamous cell carcinoma 0.004; Benign keratosis 0.001
+images/ISIC_1596930.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9538,Basal cell carcinoma 0.954; Benign melanocytic nevus 0.017; Melanoma 0.014
+images/ISIC_1936429.jpg,Basal cell carcinoma,Basal cell carcinoma,0.8987,Basal cell carcinoma 0.899; Squamous cell carcinoma 0.082; Melanoma 0.017
+images/ISIC_2087207.jpg,Basal cell carcinoma,Squamous cell carcinoma,0.6606,Squamous cell carcinoma 0.661; Benign keratosis 0.272; Basal cell carcinoma 0.066
+images/ISIC_2167653.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9654,Basal cell carcinoma 0.965; Squamous cell carcinoma 0.025; Benign keratosis 0.007
+images/ISIC_2211674.jpg,Basal cell carcinoma,Squamous cell carcinoma,0.5229,Squamous cell carcinoma 0.523; Basal cell carcinoma 0.468; Benign keratosis 0.009
+images/ISIC_2317385.jpg,Basal cell carcinoma,Melanoma,0.9849,Melanoma 0.985; Squamous cell carcinoma 0.006; Benign melanocytic nevus 0.006
+images/ISIC_2463938.jpg,Basal cell carcinoma,Basal cell carcinoma,0.5576,Basal cell carcinoma 0.558; Squamous cell carcinoma 0.290; Benign keratosis 0.145
+images/ISIC_2535067.jpg,Basal cell carcinoma,Squamous cell carcinoma,0.6419,Squamous cell carcinoma 0.642; Basal cell carcinoma 0.308; Benign keratosis 0.041
+images/ISIC_3619132.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9811,Basal cell carcinoma 0.981; Melanoma 0.009; Benign melanocytic nevus 0.009
+images/ISIC_3917948.jpg,Basal cell carcinoma,Basal cell carcinoma,0.7647,Basal cell carcinoma 0.765; Benign keratosis 0.231; Melanoma 0.003
+images/ISIC_4370328.jpg,Basal cell carcinoma,Benign melanocytic nevus,0.5108,Benign melanocytic nevus 0.511; Benign keratosis 0.436; Basal cell carcinoma 0.024
+images/ISIC_4370676.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9999,Basal cell carcinoma 1.000; Squamous cell carcinoma 0.000; Melanoma 0.000
+images/ISIC_4385084.jpg,Basal cell carcinoma,Squamous cell carcinoma,0.5745,Squamous cell carcinoma 0.574; Basal cell carcinoma 0.239; Benign keratosis 0.139
+images/ISIC_4597054.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9348,Basal cell carcinoma 0.935; Benign keratosis 0.041; Melanoma 0.013
+images/ISIC_4713713.jpg,Basal cell carcinoma,Basal cell carcinoma,0.5152,Basal cell carcinoma 0.515; Melanoma 0.317; Benign melanocytic nevus 0.139
+images/ISIC_4716453.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9663,Basal cell carcinoma 0.966; Squamous cell carcinoma 0.033; Benign keratosis 0.000
+images/ISIC_4807163.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9968,Basal cell carcinoma 0.997; Benign keratosis 0.002; Squamous cell carcinoma 0.001
+images/ISIC_4970256.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9253,Basal cell carcinoma 0.925; Squamous cell carcinoma 0.063; Benign keratosis 0.011
+images/ISIC_5007109.jpg,Basal cell carcinoma,Benign keratosis,0.6656,Benign keratosis 0.666; Melanoma 0.303; Squamous cell carcinoma 0.026
+images/ISIC_5017483.jpg,Basal cell carcinoma,Basal cell carcinoma,0.7671,Basal cell carcinoma 0.767; Squamous cell carcinoma 0.232; Benign keratosis 0.001
+images/ISIC_5036479.jpg,Basal cell carcinoma,Melanoma,0.7307,Melanoma 0.731; Squamous cell carcinoma 0.125; Basal cell carcinoma 0.071
+images/ISIC_5116256.jpg,Basal cell carcinoma,Squamous cell carcinoma,0.9159,Squamous cell carcinoma 0.916; Benign keratosis 0.080; Basal cell carcinoma 0.004
+images/ISIC_5521474.jpg,Basal cell carcinoma,Squamous cell carcinoma,0.9191,Squamous cell carcinoma 0.919; Basal cell carcinoma 0.065; Benign keratosis 0.016
+images/ISIC_5595591.jpg,Basal cell carcinoma,Basal cell carcinoma,0.8848,Basal cell carcinoma 0.885; Benign keratosis 0.069; Squamous cell carcinoma 0.030
+images/ISIC_5675875.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9609,Basal cell carcinoma 0.961; Squamous cell carcinoma 0.034; Benign keratosis 0.005
+images/ISIC_5759661.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9993,Basal cell carcinoma 0.999; Melanoma 0.001; Squamous cell carcinoma 0.000
+images/ISIC_5877775.jpg,Basal cell carcinoma,Basal cell carcinoma,0.8417,Basal cell carcinoma 0.842; Squamous cell carcinoma 0.138; Benign melanocytic nevus 0.016
+images/ISIC_5928120.jpg,Basal cell carcinoma,Basal cell carcinoma,0.7810,Basal cell carcinoma 0.781; Benign melanocytic nevus 0.100; Squamous cell carcinoma 0.084
+images/ISIC_5989162.jpg,Basal cell carcinoma,Benign melanocytic nevus,0.3874,Benign melanocytic nevus 0.387; Squamous cell carcinoma 0.233; Basal cell carcinoma 0.200
+images/ISIC_6069561.jpg,Basal cell carcinoma,Melanoma,0.5307,Melanoma 0.531; Benign melanocytic nevus 0.437; Basal cell carcinoma 0.023
+images/ISIC_6241374.jpg,Basal cell carcinoma,Squamous cell carcinoma,0.4333,Squamous cell carcinoma 0.433; Basal cell carcinoma 0.417; Benign keratosis 0.109
+images/ISIC_6248808.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9975,Basal cell carcinoma 0.997; Squamous cell carcinoma 0.002; Benign keratosis 0.000
+images/ISIC_6417205.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9999,Basal cell carcinoma 1.000; Melanoma 0.000; Benign melanocytic nevus 0.000
+images/ISIC_6442663.jpg,Basal cell carcinoma,Squamous cell carcinoma,0.9742,Squamous cell carcinoma 0.974; Benign keratosis 0.025; Basal cell carcinoma 0.000
+images/ISIC_6639957.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9958,Basal cell carcinoma 0.996; Squamous cell carcinoma 0.003; Benign keratosis 0.001
+images/ISIC_6800726.jpg,Basal cell carcinoma,Squamous cell carcinoma,0.9738,Squamous cell carcinoma 0.974; Basal cell carcinoma 0.018; Benign keratosis 0.005
+images/ISIC_6886000.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9987,Basal cell carcinoma 0.999; Squamous cell carcinoma 0.001; Melanoma 0.000
+images/ISIC_7154868.jpg,Basal cell carcinoma,Benign melanocytic nevus,0.5537,Benign melanocytic nevus 0.554; Melanoma 0.377; Benign keratosis 0.047
+images/ISIC_7346353.jpg,Basal cell carcinoma,Melanoma,0.6445,Melanoma 0.645; Basal cell carcinoma 0.227; Benign keratosis 0.112
+images/ISIC_7387499.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9982,Basal cell carcinoma 0.998; Benign keratosis 0.001; Squamous cell carcinoma 0.001
+images/ISIC_7653833.jpg,Basal cell carcinoma,Melanoma,0.9934,Melanoma 0.993; Benign melanocytic nevus 0.005; Squamous cell carcinoma 0.001
+images/ISIC_7668414.jpg,Basal cell carcinoma,Squamous cell carcinoma,0.9206,Squamous cell carcinoma 0.921; Basal cell carcinoma 0.066; Benign keratosis 0.013
+images/ISIC_7739038.jpg,Basal cell carcinoma,Squamous cell carcinoma,0.6966,Squamous cell carcinoma 0.697; Melanoma 0.238; Basal cell carcinoma 0.065
+images/ISIC_7903404.jpg,Basal cell carcinoma,Squamous cell carcinoma,0.6877,Squamous cell carcinoma 0.688; Basal cell carcinoma 0.283; Benign melanocytic nevus 0.023
+images/ISIC_8102884.jpg,Basal cell carcinoma,Basal cell carcinoma,0.4920,Basal cell carcinoma 0.492; Squamous cell carcinoma 0.427; Melanoma 0.069
+images/ISIC_8103067.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9901,Basal cell carcinoma 0.990; Squamous cell carcinoma 0.006; Benign keratosis 0.002
+images/ISIC_8361691.jpg,Basal cell carcinoma,Basal cell carcinoma,0.7110,Basal cell carcinoma 0.711; Benign keratosis 0.179; Squamous cell carcinoma 0.106
+images/ISIC_8408331.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9321,Basal cell carcinoma 0.932; Squamous cell carcinoma 0.061; Melanoma 0.006
+images/ISIC_8412921.jpg,Basal cell carcinoma,Squamous cell carcinoma,0.7240,Squamous cell carcinoma 0.724; Basal cell carcinoma 0.259; Benign keratosis 0.017
+images/ISIC_8500215.jpg,Basal cell carcinoma,Basal cell carcinoma,0.7482,Basal cell carcinoma 0.748; Benign melanocytic nevus 0.174; Squamous cell carcinoma 0.041
+images/ISIC_8540289.jpg,Basal cell carcinoma,Squamous cell carcinoma,0.9536,Squamous cell carcinoma 0.954; Basal cell carcinoma 0.036; Benign keratosis 0.010
+images/ISIC_8759947.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9975,Basal cell carcinoma 0.998; Squamous cell carcinoma 0.002; Benign keratosis 0.000
+images/ISIC_8802195.jpg,Basal cell carcinoma,Basal cell carcinoma,0.6417,Basal cell carcinoma 0.642; Squamous cell carcinoma 0.273; Benign keratosis 0.086
+images/ISIC_8880006.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9397,Basal cell carcinoma 0.940; Squamous cell carcinoma 0.052; Benign keratosis 0.007
+images/ISIC_9074861.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9952,Basal cell carcinoma 0.995; Squamous cell carcinoma 0.004; Melanoma 0.000
+images/ISIC_9104374.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9710,Basal cell carcinoma 0.971; Squamous cell carcinoma 0.029; Melanoma 0.000
+images/ISIC_9275875.jpg,Basal cell carcinoma,Squamous cell carcinoma,0.5802,Squamous cell carcinoma 0.580; Basal cell carcinoma 0.252; Benign keratosis 0.167
+images/ISIC_9314356.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9994,Basal cell carcinoma 0.999; Squamous cell carcinoma 0.000; Benign keratosis 0.000
+images/ISIC_9354948.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9826,Basal cell carcinoma 0.983; Squamous cell carcinoma 0.013; Benign keratosis 0.003
+images/ISIC_9403836.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9137,Basal cell carcinoma 0.914; Squamous cell carcinoma 0.083; Benign keratosis 0.003
+images/ISIC_9626660.jpg,Basal cell carcinoma,Melanoma,0.8275,Melanoma 0.827; Benign melanocytic nevus 0.160; Basal cell carcinoma 0.011
+images/ISIC_9721167.jpg,Basal cell carcinoma,Basal cell carcinoma,0.9971,Basal cell carcinoma 0.997; Squamous cell carcinoma 0.001; Benign keratosis 0.001
+images/ISIC_9998679.jpg,Basal cell carcinoma,Squamous cell carcinoma,0.9035,Squamous cell carcinoma 0.903; Basal cell carcinoma 0.062; Benign keratosis 0.034
+images/ISIC_0011431.jpg,Benign keratosis,Benign keratosis,0.5633,Benign keratosis 0.563; Benign melanocytic nevus 0.280; Melanoma 0.153
+images/ISIC_0012030.jpg,Benign keratosis,Benign keratosis,0.8193,Benign keratosis 0.819; Melanoma 0.132; Benign melanocytic nevus 0.037
+images/ISIC_0012757.jpg,Benign keratosis,Benign keratosis,0.9756,Benign keratosis 0.976; Benign melanocytic nevus 0.011; Squamous cell carcinoma 0.011
+images/ISIC_0012833.jpg,Benign keratosis,Benign keratosis,0.9821,Benign keratosis 0.982; Benign melanocytic nevus 0.011; Squamous cell carcinoma 0.006
+images/ISIC_0012869.jpg,Benign keratosis,Basal cell carcinoma,0.9328,Basal cell carcinoma 0.933; Squamous cell carcinoma 0.063; Benign melanocytic nevus 0.002
+images/ISIC_0013040.jpg,Benign keratosis,Benign keratosis,0.7913,Benign keratosis 0.791; Benign melanocytic nevus 0.116; Squamous cell carcinoma 0.092
+images/ISIC_0013054.jpg,Benign keratosis,Benign melanocytic nevus,0.9836,Benign melanocytic nevus 0.984; Melanoma 0.010; Basal cell carcinoma 0.005
+images/ISIC_0013160.jpg,Benign keratosis,Benign keratosis,0.7791,Benign keratosis 0.779; Squamous cell carcinoma 0.147; Benign melanocytic nevus 0.046
+images/ISIC_0013236.jpg,Benign keratosis,Squamous cell carcinoma,0.5416,Squamous cell carcinoma 0.542; Benign keratosis 0.454; Benign melanocytic nevus 0.003
+images/ISIC_0013270.jpg,Benign keratosis,Benign keratosis,0.8167,Benign keratosis 0.817; Melanoma 0.074; Benign melanocytic nevus 0.056
+images/ISIC_0013319.jpg,Benign keratosis,Squamous cell carcinoma,0.9076,Squamous cell carcinoma 0.908; Benign keratosis 0.088; Melanoma 0.004
+images/ISIC_0013421.jpg,Benign keratosis,Benign keratosis,0.8517,Benign keratosis 0.852; Squamous cell carcinoma 0.076; Melanoma 0.064
+images/ISIC_0013458.jpg,Benign keratosis,Benign melanocytic nevus,0.7444,Benign melanocytic nevus 0.744; Benign keratosis 0.252; Squamous cell carcinoma 0.004
+images/ISIC_0013580.jpg,Benign keratosis,Benign keratosis,0.8229,Benign keratosis 0.823; Squamous cell carcinoma 0.096; Benign melanocytic nevus 0.067
+images/ISIC_0013682.jpg,Benign keratosis,Squamous cell carcinoma,0.7782,Squamous cell carcinoma 0.778; Benign keratosis 0.131; Basal cell carcinoma 0.089
+images/ISIC_0013693.jpg,Benign keratosis,Squamous cell carcinoma,0.7435,Squamous cell carcinoma 0.743; Benign keratosis 0.219; Benign melanocytic nevus 0.036
+images/ISIC_0014210.jpg,Benign keratosis,Melanoma,0.5305,Melanoma 0.530; Benign melanocytic nevus 0.169; Basal cell carcinoma 0.164
+images/ISIC_0014393.jpg,Benign keratosis,Benign melanocytic nevus,0.4005,Benign melanocytic nevus 0.401; Basal cell carcinoma 0.363; Squamous cell carcinoma 0.165
+images/ISIC_0014539.jpg,Benign keratosis,Basal cell carcinoma,0.6885,Basal cell carcinoma 0.688; Squamous cell carcinoma 0.216; Benign keratosis 0.081
+images/ISIC_0014793.jpg,Benign keratosis,Benign melanocytic nevus,0.7132,Benign melanocytic nevus 0.713; Benign keratosis 0.273; Melanoma 0.013
+images/ISIC_0014806.jpg,Benign keratosis,Benign keratosis,0.4849,Benign keratosis 0.485; Melanoma 0.211; Benign melanocytic nevus 0.211
+images/ISIC_0014823.jpg,Benign keratosis,Benign melanocytic nevus,0.9195,Benign melanocytic nevus 0.920; Benign keratosis 0.056; Melanoma 0.024
+images/ISIC_0014831.jpg,Benign keratosis,Benign melanocytic nevus,0.7545,Benign melanocytic nevus 0.755; Melanoma 0.244; Benign keratosis 0.001
+images/ISIC_0015153.jpg,Benign keratosis,Benign keratosis,0.9833,Benign keratosis 0.983; Benign melanocytic nevus 0.017; Melanoma 0.000
+images/ISIC_0015253.jpg,Benign keratosis,Benign keratosis,0.7949,Benign keratosis 0.795; Benign melanocytic nevus 0.191; Melanoma 0.014
+images/ISIC_0015321.jpg,Benign keratosis,Benign melanocytic nevus,0.9731,Benign melanocytic nevus 0.973; Benign keratosis 0.021; Melanoma 0.006
+images/ISIC_0015333.jpg,Benign keratosis,Benign keratosis,0.9922,Benign keratosis 0.992; Benign melanocytic nevus 0.007; Melanoma 0.001
+images/ISIC_0015337.jpg,Benign keratosis,Melanoma,0.7283,Melanoma 0.728; Benign melanocytic nevus 0.232; Benign keratosis 0.022
+images/ISIC_0015361.jpg,Benign keratosis,Benign keratosis,0.9244,Benign keratosis 0.924; Benign melanocytic nevus 0.074; Basal cell carcinoma 0.001
+images/ISIC_0015385.jpg,Benign keratosis,Benign keratosis,0.9996,Benign keratosis 1.000; Benign melanocytic nevus 0.000; Melanoma 0.000
+images/ISIC_0015471.jpg,Benign keratosis,Benign melanocytic nevus,0.9166,Benign melanocytic nevus 0.917; Melanoma 0.082; Benign keratosis 0.001
+images/ISIC_0015613.jpg,Benign keratosis,Benign keratosis,0.8576,Benign keratosis 0.858; Benign melanocytic nevus 0.124; Squamous cell carcinoma 0.014
+images/ISIC_0054840.jpg,Benign keratosis,Benign keratosis,0.9890,Benign keratosis 0.989; Melanoma 0.005; Basal cell carcinoma 0.003
+images/ISIC_0055365.jpg,Benign keratosis,Melanoma,0.7668,Melanoma 0.767; Benign keratosis 0.228; Benign melanocytic nevus 0.005
+images/ISIC_0055381.jpg,Benign keratosis,Benign keratosis,0.4068,Benign keratosis 0.407; Melanoma 0.331; Benign melanocytic nevus 0.245
+images/ISIC_0055390.jpg,Benign keratosis,Benign keratosis,0.9906,Benign keratosis 0.991; Melanoma 0.006; Basal cell carcinoma 0.003
+images/ISIC_0055800.jpg,Benign keratosis,Basal cell carcinoma,0.5420,Basal cell carcinoma 0.542; Benign keratosis 0.303; Melanoma 0.081
+images/ISIC_0056175.jpg,Benign keratosis,Benign keratosis,0.9592,Benign keratosis 0.959; Melanoma 0.034; Basal cell carcinoma 0.004
+images/ISIC_0056542.jpg,Benign keratosis,Benign keratosis,0.9947,Benign keratosis 0.995; Basal cell carcinoma 0.005; Squamous cell carcinoma 0.001
+images/ISIC_0056786.jpg,Benign keratosis,Benign keratosis,0.9985,Benign keratosis 0.998; Squamous cell carcinoma 0.001; Basal cell carcinoma 0.000
+images/ISIC_0056829.jpg,Benign keratosis,Squamous cell carcinoma,0.6776,Squamous cell carcinoma 0.678; Basal cell carcinoma 0.184; Benign keratosis 0.135
+images/ISIC_0057159.jpg,Benign keratosis,Benign keratosis,0.7658,Benign keratosis 0.766; Benign melanocytic nevus 0.123; Melanoma 0.098
+images/ISIC_0057794.jpg,Benign keratosis,Benign keratosis,0.8426,Benign keratosis 0.843; Melanoma 0.076; Basal cell carcinoma 0.073
+images/ISIC_0058944.jpg,Benign keratosis,Squamous cell carcinoma,0.5249,Squamous cell carcinoma 0.525; Basal cell carcinoma 0.397; Benign keratosis 0.074
+images/ISIC_0060173.jpg,Benign keratosis,Basal cell carcinoma,0.5783,Basal cell carcinoma 0.578; Benign keratosis 0.266; Squamous cell carcinoma 0.150
+images/ISIC_0061820.jpg,Benign keratosis,Basal cell carcinoma,0.5725,Basal cell carcinoma 0.573; Squamous cell carcinoma 0.355; Benign keratosis 0.071
+images/ISIC_0061840.jpg,Benign keratosis,Benign keratosis,0.9933,Benign keratosis 0.993; Melanoma 0.004; Basal cell carcinoma 0.003
+images/ISIC_0062165.jpg,Benign keratosis,Basal cell carcinoma,0.9726,Basal cell carcinoma 0.973; Melanoma 0.013; Benign keratosis 0.010
+images/ISIC_0062379.jpg,Benign keratosis,Benign keratosis,0.9784,Benign keratosis 0.978; Squamous cell carcinoma 0.020; Basal cell carcinoma 0.001
+images/ISIC_0062383.jpg,Benign keratosis,Benign keratosis,0.9878,Benign keratosis 0.988; Melanoma 0.005; Basal cell carcinoma 0.005
+images/ISIC_0062549.jpg,Benign keratosis,Basal cell carcinoma,0.6847,Basal cell carcinoma 0.685; Squamous cell carcinoma 0.252; Benign keratosis 0.056
+images/ISIC_0063163.jpg,Benign keratosis,Melanoma,0.6213,Melanoma 0.621; Benign keratosis 0.377; Benign melanocytic nevus 0.001
+images/ISIC_0063814.jpg,Benign keratosis,Benign keratosis,0.9905,Benign keratosis 0.990; Melanoma 0.009; Basal cell carcinoma 0.000
+images/ISIC_0064896.jpg,Benign keratosis,Benign keratosis,0.9998,Benign keratosis 1.000; Melanoma 0.000; Benign melanocytic nevus 0.000
+images/ISIC_0067634.jpg,Benign keratosis,Benign keratosis,0.9863,Benign keratosis 0.986; Squamous cell carcinoma 0.007; Basal cell carcinoma 0.007
+images/ISIC_0067996.jpg,Benign keratosis,Benign keratosis,0.9744,Benign keratosis 0.974; Melanoma 0.015; Basal cell carcinoma 0.009
+images/ISIC_0068436.jpg,Benign keratosis,Benign keratosis,0.9548,Benign keratosis 0.955; Melanoma 0.043; Basal cell carcinoma 0.001
+images/ISIC_0069312.jpg,Benign keratosis,Benign keratosis,0.9599,Benign keratosis 0.960; Benign melanocytic nevus 0.039; Basal cell carcinoma 0.001
+images/ISIC_0069658.jpg,Benign keratosis,Basal cell carcinoma,0.4386,Basal cell carcinoma 0.439; Melanoma 0.265; Benign keratosis 0.249
+images/ISIC_0069978.jpg,Benign keratosis,Melanoma,0.5101,Melanoma 0.510; Benign melanocytic nevus 0.401; Basal cell carcinoma 0.080
+images/ISIC_0070023.jpg,Benign keratosis,Benign keratosis,0.9834,Benign keratosis 0.983; Melanoma 0.016; Benign melanocytic nevus 0.000
+images/ISIC_0071930.jpg,Benign keratosis,Benign keratosis,0.9979,Benign keratosis 0.998; Benign melanocytic nevus 0.002; Melanoma 0.000
+images/ISIC_0460170.jpg,Benign keratosis,Basal cell carcinoma,0.4791,Basal cell carcinoma 0.479; Melanoma 0.238; Benign melanocytic nevus 0.138
+images/ISIC_0788453.jpg,Benign keratosis,Melanoma,0.4533,Melanoma 0.453; Benign melanocytic nevus 0.266; Squamous cell carcinoma 0.173
+images/ISIC_0968773.jpg,Benign keratosis,Benign melanocytic nevus,0.9765,Benign melanocytic nevus 0.976; Benign keratosis 0.011; Melanoma 0.007
+images/ISIC_1118807.jpg,Benign keratosis,Benign keratosis,0.8092,Benign keratosis 0.809; Melanoma 0.164; Benign melanocytic nevus 0.021
+images/ISIC_1204654.jpg,Benign keratosis,Benign melanocytic nevus,0.8313,Benign melanocytic nevus 0.831; Benign keratosis 0.140; Melanoma 0.021
+images/ISIC_1212608.jpg,Benign keratosis,Basal cell carcinoma,0.8305,Basal cell carcinoma 0.830; Squamous cell carcinoma 0.109; Benign keratosis 0.031
+images/ISIC_1322621.jpg,Benign keratosis,Benign keratosis,0.9744,Benign keratosis 0.974; Squamous cell carcinoma 0.025; Benign melanocytic nevus 0.000
+images/ISIC_1593260.jpg,Benign keratosis,Melanoma,0.4306,Melanoma 0.431; Benign keratosis 0.251; Basal cell carcinoma 0.234
+images/ISIC_1897507.jpg,Benign keratosis,Benign melanocytic nevus,0.9456,Benign melanocytic nevus 0.946; Benign keratosis 0.051; Melanoma 0.003
+images/ISIC_2117677.jpg,Benign keratosis,Squamous cell carcinoma,0.9666,Squamous cell carcinoma 0.967; Benign keratosis 0.016; Melanoma 0.014
+images/ISIC_2140099.jpg,Benign keratosis,Melanoma,0.6333,Melanoma 0.633; Benign keratosis 0.286; Benign melanocytic nevus 0.077
+images/ISIC_2418299.jpg,Benign keratosis,Benign keratosis,0.4425,Benign keratosis 0.443; Squamous cell carcinoma 0.399; Melanoma 0.107
+images/ISIC_2568976.jpg,Benign keratosis,Benign keratosis,0.9732,Benign keratosis 0.973; Benign melanocytic nevus 0.022; Basal cell carcinoma 0.004
+images/ISIC_2769033.jpg,Benign keratosis,Squamous cell carcinoma,0.9810,Squamous cell carcinoma 0.981; Benign keratosis 0.019; Melanoma 0.000
+images/ISIC_3256836.jpg,Benign keratosis,Benign keratosis,0.9047,Benign keratosis 0.905; Squamous cell carcinoma 0.092; Basal cell carcinoma 0.003
+images/ISIC_3421141.jpg,Benign keratosis,Benign keratosis,0.7375,Benign keratosis 0.738; Benign melanocytic nevus 0.130; Basal cell carcinoma 0.072
+images/ISIC_3698568.jpg,Benign keratosis,Benign keratosis,0.6384,Benign keratosis 0.638; Squamous cell carcinoma 0.357; Basal cell carcinoma 0.002
+images/ISIC_3751908.jpg,Benign keratosis,Benign melanocytic nevus,0.9807,Benign melanocytic nevus 0.981; Benign keratosis 0.017; Melanoma 0.003
+images/ISIC_3945700.jpg,Benign keratosis,Squamous cell carcinoma,0.9517,Squamous cell carcinoma 0.952; Benign keratosis 0.025; Basal cell carcinoma 0.024
+images/ISIC_4056904.jpg,Benign keratosis,Basal cell carcinoma,0.8820,Basal cell carcinoma 0.882; Squamous cell carcinoma 0.116; Melanoma 0.001
+images/ISIC_4063953.jpg,Benign keratosis,Benign keratosis,0.9720,Benign keratosis 0.972; Melanoma 0.016; Benign melanocytic nevus 0.012
+images/ISIC_4100532.jpg,Benign keratosis,Benign keratosis,0.6749,Benign keratosis 0.675; Squamous cell carcinoma 0.323; Melanoma 0.001
+images/ISIC_4111788.jpg,Benign keratosis,Squamous cell carcinoma,0.5431,Squamous cell carcinoma 0.543; Benign keratosis 0.448; Melanoma 0.005
+images/ISIC_4499650.jpg,Benign keratosis,Benign keratosis,0.9843,Benign keratosis 0.984; Benign melanocytic nevus 0.014; Melanoma 0.002
+images/ISIC_4761090.jpg,Benign keratosis,Benign melanocytic nevus,0.9029,Benign melanocytic nevus 0.903; Melanoma 0.076; Benign keratosis 0.015
+images/ISIC_5042685.jpg,Benign keratosis,Squamous cell carcinoma,0.7594,Squamous cell carcinoma 0.759; Basal cell carcinoma 0.226; Benign keratosis 0.014
+images/ISIC_5070010.jpg,Benign keratosis,Melanoma,0.9378,Melanoma 0.938; Benign keratosis 0.051; Benign melanocytic nevus 0.008
+images/ISIC_5255131.jpg,Benign keratosis,Benign keratosis,0.8144,Benign keratosis 0.814; Benign melanocytic nevus 0.152; Melanoma 0.033
+images/ISIC_5407240.jpg,Benign keratosis,Melanoma,0.6353,Melanoma 0.635; Benign melanocytic nevus 0.361; Benign keratosis 0.003
+images/ISIC_5415740.jpg,Benign keratosis,Basal cell carcinoma,0.6095,Basal cell carcinoma 0.610; Squamous cell carcinoma 0.282; Benign keratosis 0.106
+images/ISIC_5634573.jpg,Benign keratosis,Benign keratosis,0.8319,Benign keratosis 0.832; Squamous cell carcinoma 0.162; Basal cell carcinoma 0.005
+images/ISIC_5708658.jpg,Benign keratosis,Benign keratosis,0.8711,Benign keratosis 0.871; Benign melanocytic nevus 0.090; Melanoma 0.031
+images/ISIC_5958409.jpg,Benign keratosis,Benign melanocytic nevus,0.9531,Benign melanocytic nevus 0.953; Melanoma 0.046; Benign keratosis 0.000
+images/ISIC_6162564.jpg,Benign keratosis,Squamous cell carcinoma,0.9957,Squamous cell carcinoma 0.996; Benign keratosis 0.004; Basal cell carcinoma 0.001
+images/ISIC_6416127.jpg,Benign keratosis,Squamous cell carcinoma,0.7972,Squamous cell carcinoma 0.797; Benign keratosis 0.197; Melanoma 0.004
+images/ISIC_6638374.jpg,Benign keratosis,Benign keratosis,0.9982,Benign keratosis 0.998; Benign melanocytic nevus 0.002; Squamous cell carcinoma 0.000
+images/ISIC_6769979.jpg,Benign keratosis,Benign keratosis,0.8358,Benign keratosis 0.836; Squamous cell carcinoma 0.141; Basal cell carcinoma 0.018
+images/ISIC_6885016.jpg,Benign keratosis,Benign melanocytic nevus,0.6436,Benign melanocytic nevus 0.644; Benign keratosis 0.211; Squamous cell carcinoma 0.083
+images/ISIC_6893147.jpg,Benign keratosis,Squamous cell carcinoma,0.9295,Squamous cell carcinoma 0.929; Benign keratosis 0.064; Melanoma 0.007
+images/ISIC_6931024.jpg,Benign keratosis,Benign keratosis,0.9952,Benign keratosis 0.995; Benign melanocytic nevus 0.003; Squamous cell carcinoma 0.002
+images/ISIC_6974497.jpg,Benign keratosis,Benign melanocytic nevus,0.9989,Benign melanocytic nevus 0.999; Basal cell carcinoma 0.001; Melanoma 0.000
+images/ISIC_7070088.jpg,Benign keratosis,Melanoma,0.7194,Melanoma 0.719; Benign keratosis 0.193; Benign melanocytic nevus 0.087
+images/ISIC_7965372.jpg,Benign keratosis,Benign keratosis,0.7810,Benign keratosis 0.781; Squamous cell carcinoma 0.092; Basal cell carcinoma 0.082
+images/ISIC_8038352.jpg,Benign keratosis,Squamous cell carcinoma,0.9767,Squamous cell carcinoma 0.977; Benign keratosis 0.023; Basal cell carcinoma 0.000
+images/ISIC_8460948.jpg,Benign keratosis,Benign melanocytic nevus,0.9317,Benign melanocytic nevus 0.932; Benign keratosis 0.045; Melanoma 0.021
+images/ISIC_8501248.jpg,Benign keratosis,Benign keratosis,0.9070,Benign keratosis 0.907; Benign melanocytic nevus 0.054; Melanoma 0.039
+images/ISIC_8510848.jpg,Benign keratosis,Benign keratosis,0.9962,Benign keratosis 0.996; Squamous cell carcinoma 0.004; Benign melanocytic nevus 0.000
+images/ISIC_8725993.jpg,Benign keratosis,Benign melanocytic nevus,0.6406,Benign melanocytic nevus 0.641; Melanoma 0.295; Benign keratosis 0.060
+images/ISIC_8754972.jpg,Benign keratosis,Squamous cell carcinoma,0.7396,Squamous cell carcinoma 0.740; Benign keratosis 0.255; Melanoma 0.005
+images/ISIC_8858676.jpg,Benign keratosis,Benign keratosis,0.9754,Benign keratosis 0.975; Benign melanocytic nevus 0.023; Squamous cell carcinoma 0.002
+images/ISIC_8931482.jpg,Benign keratosis,Squamous cell carcinoma,0.5121,Squamous cell carcinoma 0.512; Benign keratosis 0.347; Benign melanocytic nevus 0.090
+images/ISIC_8976859.jpg,Benign keratosis,Basal cell carcinoma,0.9998,Basal cell carcinoma 1.000; Squamous cell carcinoma 0.000; Benign keratosis 0.000
+images/ISIC_9116328.jpg,Benign keratosis,Benign keratosis,0.9725,Benign keratosis 0.973; Melanoma 0.020; Squamous cell carcinoma 0.004
+images/ISIC_9120690.jpg,Benign keratosis,Benign keratosis,0.9996,Benign keratosis 1.000; Squamous cell carcinoma 0.000; Melanoma 0.000
+images/ISIC_9342419.jpg,Benign keratosis,Benign melanocytic nevus,0.6638,Benign melanocytic nevus 0.664; Squamous cell carcinoma 0.137; Melanoma 0.094
+images/ISIC_9406973.jpg,Benign keratosis,Benign keratosis,0.9944,Benign keratosis 0.994; Melanoma 0.004; Squamous cell carcinoma 0.001
+images/ISIC_9501706.jpg,Benign keratosis,Benign keratosis,0.9689,Benign keratosis 0.969; Squamous cell carcinoma 0.022; Melanoma 0.004
+images/ISIC_9540352.jpg,Benign keratosis,Melanoma,0.5975,Melanoma 0.597; Benign melanocytic nevus 0.334; Basal cell carcinoma 0.046
+images/ISIC_9977122.jpg,Benign keratosis,Benign keratosis,0.9981,Benign keratosis 0.998; Benign melanocytic nevus 0.001; Melanoma 0.000
+images/ISIC_0011455.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.7989,Benign melanocytic nevus 0.799; Melanoma 0.175; Basal cell carcinoma 0.025
+images/ISIC_0011635.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9999,Benign melanocytic nevus 1.000; Melanoma 0.000; Basal cell carcinoma 0.000
+images/ISIC_0011768.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9068,Benign melanocytic nevus 0.907; Melanoma 0.093; Benign keratosis 0.001
+images/ISIC_0011793.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.7812,Benign melanocytic nevus 0.781; Melanoma 0.218; Benign keratosis 0.000
+images/ISIC_0011893.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.8716,Benign melanocytic nevus 0.872; Melanoma 0.128; Benign keratosis 0.000
+images/ISIC_0011906.jpg,Benign melanocytic nevus,Melanoma,0.7068,Melanoma 0.707; Benign melanocytic nevus 0.277; Basal cell carcinoma 0.010
+images/ISIC_0014725.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9996,Benign melanocytic nevus 1.000; Melanoma 0.000; Benign keratosis 0.000
+images/ISIC_0014782.jpg,Benign melanocytic nevus,Benign keratosis,0.6505,Benign keratosis 0.650; Benign melanocytic nevus 0.348; Melanoma 0.001
+images/ISIC_0014792.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.7627,Benign melanocytic nevus 0.763; Melanoma 0.175; Benign keratosis 0.061
+images/ISIC_0014796.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9993,Benign melanocytic nevus 0.999; Melanoma 0.001; Benign keratosis 0.000
+images/ISIC_0014903.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9812,Benign melanocytic nevus 0.981; Melanoma 0.018; Basal cell carcinoma 0.001
+images/ISIC_0014927.jpg,Benign melanocytic nevus,Benign melanocytic nevus,1.0000,Benign melanocytic nevus 1.000; Benign keratosis 0.000; Melanoma 0.000
+images/ISIC_0015016.jpg,Benign melanocytic nevus,Benign melanocytic nevus,1.0000,Benign melanocytic nevus 1.000; Melanoma 0.000; Benign keratosis 0.000
+images/ISIC_0015352.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9996,Benign melanocytic nevus 1.000; Melanoma 0.000; Benign keratosis 0.000
+images/ISIC_0015354.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9766,Benign melanocytic nevus 0.977; Melanoma 0.023; Benign keratosis 0.000
+images/ISIC_0015360.jpg,Benign melanocytic nevus,Melanoma,0.8831,Melanoma 0.883; Basal cell carcinoma 0.061; Benign melanocytic nevus 0.056
+images/ISIC_0015412.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9793,Benign melanocytic nevus 0.979; Melanoma 0.013; Benign keratosis 0.006
+images/ISIC_0015449.jpg,Benign melanocytic nevus,Melanoma,0.9812,Melanoma 0.981; Benign melanocytic nevus 0.015; Squamous cell carcinoma 0.002
+images/ISIC_0015487.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9827,Benign melanocytic nevus 0.983; Melanoma 0.012; Benign keratosis 0.005
+images/ISIC_0015524.jpg,Benign melanocytic nevus,Melanoma,0.5808,Melanoma 0.581; Benign melanocytic nevus 0.412; Benign keratosis 0.008
+images/ISIC_0015622.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9584,Benign melanocytic nevus 0.958; Melanoma 0.024; Benign keratosis 0.016
+images/ISIC_0234964.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9795,Benign melanocytic nevus 0.979; Benign keratosis 0.017; Melanoma 0.003
+images/ISIC_0237636.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9493,Benign melanocytic nevus 0.949; Melanoma 0.050; Squamous cell carcinoma 0.000
+images/ISIC_0248114.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9264,Benign melanocytic nevus 0.926; Melanoma 0.056; Benign keratosis 0.009
+images/ISIC_0384107.jpg,Benign melanocytic nevus,Melanoma,0.9748,Melanoma 0.975; Benign melanocytic nevus 0.018; Squamous cell carcinoma 0.005
+images/ISIC_0430904.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9521,Benign melanocytic nevus 0.952; Melanoma 0.039; Benign keratosis 0.005
+images/ISIC_0493786.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9572,Benign melanocytic nevus 0.957; Melanoma 0.040; Benign keratosis 0.002
+images/ISIC_0592946.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.6122,Benign melanocytic nevus 0.612; Melanoma 0.337; Benign keratosis 0.050
+images/ISIC_0614911.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9883,Benign melanocytic nevus 0.988; Melanoma 0.009; Benign keratosis 0.003
+images/ISIC_0694033.jpg,Benign melanocytic nevus,Melanoma,0.5733,Melanoma 0.573; Benign melanocytic nevus 0.403; Benign keratosis 0.019
+images/ISIC_0774442.jpg,Benign melanocytic nevus,Melanoma,0.8939,Melanoma 0.894; Benign keratosis 0.102; Benign melanocytic nevus 0.003
+images/ISIC_0901635.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9970,Benign melanocytic nevus 0.997; Melanoma 0.003; Benign keratosis 0.000
+images/ISIC_0909402.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.7860,Benign melanocytic nevus 0.786; Melanoma 0.202; Basal cell carcinoma 0.008
+images/ISIC_0938864.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.5903,Benign melanocytic nevus 0.590; Benign keratosis 0.352; Basal cell carcinoma 0.033
+images/ISIC_1007406.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.8785,Benign melanocytic nevus 0.879; Melanoma 0.109; Benign keratosis 0.010
+images/ISIC_1092675.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.8081,Benign melanocytic nevus 0.808; Melanoma 0.146; Benign keratosis 0.039
+images/ISIC_1328183.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.8755,Benign melanocytic nevus 0.875; Benign keratosis 0.119; Melanoma 0.005
+images/ISIC_1384413.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.5979,Benign melanocytic nevus 0.598; Benign keratosis 0.347; Melanoma 0.043
+images/ISIC_1626055.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9947,Benign melanocytic nevus 0.995; Benign keratosis 0.004; Melanoma 0.002
+images/ISIC_1642210.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.7396,Benign melanocytic nevus 0.740; Melanoma 0.217; Squamous cell carcinoma 0.041
+images/ISIC_1875012.jpg,Benign melanocytic nevus,Melanoma,0.8838,Melanoma 0.884; Benign melanocytic nevus 0.115; Benign keratosis 0.001
+images/ISIC_1897994.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9442,Benign melanocytic nevus 0.944; Melanoma 0.055; Benign keratosis 0.000
+images/ISIC_1929320.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9841,Benign melanocytic nevus 0.984; Melanoma 0.013; Benign keratosis 0.003
+images/ISIC_2071418.jpg,Benign melanocytic nevus,Melanoma,0.7742,Melanoma 0.774; Benign melanocytic nevus 0.118; Basal cell carcinoma 0.064
+images/ISIC_2078543.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.8695,Benign melanocytic nevus 0.870; Melanoma 0.129; Benign keratosis 0.002
+images/ISIC_2194390.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9638,Benign melanocytic nevus 0.964; Melanoma 0.035; Basal cell carcinoma 0.000
+images/ISIC_2203306.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9964,Benign melanocytic nevus 0.996; Melanoma 0.004; Benign keratosis 0.000
+images/ISIC_2350747.jpg,Benign melanocytic nevus,Melanoma,0.5527,Melanoma 0.553; Benign melanocytic nevus 0.443; Benign keratosis 0.004
+images/ISIC_2687175.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9608,Benign melanocytic nevus 0.961; Melanoma 0.039; Benign keratosis 0.000
+images/ISIC_2727016.jpg,Benign melanocytic nevus,Benign keratosis,0.5476,Benign keratosis 0.548; Benign melanocytic nevus 0.291; Melanoma 0.113
+images/ISIC_2976456.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9484,Benign melanocytic nevus 0.948; Benign keratosis 0.040; Melanoma 0.012
+images/ISIC_3175789.jpg,Benign melanocytic nevus,Benign keratosis,0.8665,Benign keratosis 0.866; Benign melanocytic nevus 0.121; Melanoma 0.012
+images/ISIC_3364243.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9936,Benign melanocytic nevus 0.994; Melanoma 0.004; Benign keratosis 0.002
+images/ISIC_3379289.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9768,Benign melanocytic nevus 0.977; Melanoma 0.022; Benign keratosis 0.001
+images/ISIC_3428523.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9873,Benign melanocytic nevus 0.987; Melanoma 0.012; Benign keratosis 0.001
+images/ISIC_3430492.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.5026,Benign melanocytic nevus 0.503; Squamous cell carcinoma 0.269; Benign keratosis 0.224
+images/ISIC_3468294.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.4753,Benign melanocytic nevus 0.475; Basal cell carcinoma 0.448; Melanoma 0.068
+images/ISIC_3521744.jpg,Benign melanocytic nevus,Melanoma,0.8931,Melanoma 0.893; Benign melanocytic nevus 0.101; Benign keratosis 0.003
+images/ISIC_3716686.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9931,Benign melanocytic nevus 0.993; Melanoma 0.006; Benign keratosis 0.001
+images/ISIC_3783915.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9235,Benign melanocytic nevus 0.923; Melanoma 0.074; Benign keratosis 0.002
+images/ISIC_3804339.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9325,Benign melanocytic nevus 0.933; Melanoma 0.055; Benign keratosis 0.012
+images/ISIC_3822815.jpg,Benign melanocytic nevus,Basal cell carcinoma,0.5092,Basal cell carcinoma 0.509; Melanoma 0.355; Benign melanocytic nevus 0.122
+images/ISIC_3994631.jpg,Benign melanocytic nevus,Melanoma,0.5531,Melanoma 0.553; Benign melanocytic nevus 0.447; Benign keratosis 0.000
+images/ISIC_4000026.jpg,Benign melanocytic nevus,Melanoma,0.9999,Melanoma 1.000; Benign keratosis 0.000; Benign melanocytic nevus 0.000
+images/ISIC_4030656.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.7937,Benign melanocytic nevus 0.794; Melanoma 0.206; Benign keratosis 0.000
+images/ISIC_4520704.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.8488,Benign melanocytic nevus 0.849; Melanoma 0.151; Benign keratosis 0.000
+images/ISIC_4646202.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.8816,Benign melanocytic nevus 0.882; Melanoma 0.113; Benign keratosis 0.005
+images/ISIC_4890586.jpg,Benign melanocytic nevus,Basal cell carcinoma,0.8196,Basal cell carcinoma 0.820; Benign melanocytic nevus 0.095; Squamous cell carcinoma 0.040
+images/ISIC_4909462.jpg,Benign melanocytic nevus,Melanoma,0.9782,Melanoma 0.978; Benign melanocytic nevus 0.016; Benign keratosis 0.003
+images/ISIC_5280920.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9950,Benign melanocytic nevus 0.995; Melanoma 0.005; Benign keratosis 0.000
+images/ISIC_5370367.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9898,Benign melanocytic nevus 0.990; Melanoma 0.010; Benign keratosis 0.001
+images/ISIC_5435863.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9840,Benign melanocytic nevus 0.984; Melanoma 0.011; Squamous cell carcinoma 0.003
+images/ISIC_5491443.jpg,Benign melanocytic nevus,Melanoma,0.9895,Melanoma 0.990; Benign melanocytic nevus 0.010; Benign keratosis 0.000
+images/ISIC_5638751.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9265,Benign melanocytic nevus 0.926; Benign keratosis 0.053; Basal cell carcinoma 0.010
+images/ISIC_5717763.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9953,Benign melanocytic nevus 0.995; Melanoma 0.003; Benign keratosis 0.002
+images/ISIC_5981219.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9602,Benign melanocytic nevus 0.960; Benign keratosis 0.038; Melanoma 0.002
+images/ISIC_6050113.jpg,Benign melanocytic nevus,Melanoma,0.7617,Melanoma 0.762; Benign keratosis 0.235; Benign melanocytic nevus 0.002
+images/ISIC_6078205.jpg,Benign melanocytic nevus,Melanoma,0.8467,Melanoma 0.847; Benign melanocytic nevus 0.116; Benign keratosis 0.034
+images/ISIC_6119036.jpg,Benign melanocytic nevus,Melanoma,0.6329,Melanoma 0.633; Benign melanocytic nevus 0.345; Benign keratosis 0.022
+images/ISIC_6231450.jpg,Benign melanocytic nevus,Melanoma,0.9299,Melanoma 0.930; Benign melanocytic nevus 0.068; Benign keratosis 0.001
+images/ISIC_6416533.jpg,Benign melanocytic nevus,Melanoma,0.5159,Melanoma 0.516; Benign melanocytic nevus 0.428; Basal cell carcinoma 0.045
+images/ISIC_6694200.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9385,Benign melanocytic nevus 0.938; Benign keratosis 0.052; Melanoma 0.006
+images/ISIC_6731294.jpg,Benign melanocytic nevus,Melanoma,0.5740,Melanoma 0.574; Benign melanocytic nevus 0.304; Benign keratosis 0.086
+images/ISIC_6794899.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.5996,Benign melanocytic nevus 0.600; Melanoma 0.399; Benign keratosis 0.001
+images/ISIC_7297749.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9977,Benign melanocytic nevus 0.998; Melanoma 0.002; Benign keratosis 0.000
+images/ISIC_7441957.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.5707,Benign melanocytic nevus 0.571; Melanoma 0.425; Benign keratosis 0.004
+images/ISIC_7645523.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9972,Benign melanocytic nevus 0.997; Melanoma 0.003; Benign keratosis 0.000
+images/ISIC_7670737.jpg,Benign melanocytic nevus,Melanoma,0.9619,Melanoma 0.962; Benign melanocytic nevus 0.021; Benign keratosis 0.013
+images/ISIC_8054626.jpg,Benign melanocytic nevus,Melanoma,0.7611,Melanoma 0.761; Benign melanocytic nevus 0.233; Benign keratosis 0.006
+images/ISIC_8085925.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.7881,Benign melanocytic nevus 0.788; Melanoma 0.114; Benign keratosis 0.067
+images/ISIC_8201369.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.8261,Benign melanocytic nevus 0.826; Melanoma 0.153; Benign keratosis 0.021
+images/ISIC_8258916.jpg,Benign melanocytic nevus,Melanoma,0.7574,Melanoma 0.757; Benign melanocytic nevus 0.241; Benign keratosis 0.001
+images/ISIC_8276999.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9934,Benign melanocytic nevus 0.993; Melanoma 0.006; Basal cell carcinoma 0.000
+images/ISIC_8581330.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.7539,Benign melanocytic nevus 0.754; Melanoma 0.239; Benign keratosis 0.003
+images/ISIC_8587544.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9976,Benign melanocytic nevus 0.998; Melanoma 0.002; Benign keratosis 0.000
+images/ISIC_8628639.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.7273,Benign melanocytic nevus 0.727; Melanoma 0.272; Benign keratosis 0.001
+images/ISIC_8632387.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9517,Benign melanocytic nevus 0.952; Melanoma 0.042; Benign keratosis 0.006
+images/ISIC_8633461.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9958,Benign melanocytic nevus 0.996; Melanoma 0.004; Benign keratosis 0.000
+images/ISIC_8662803.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.8171,Benign melanocytic nevus 0.817; Melanoma 0.146; Benign keratosis 0.036
+images/ISIC_8673390.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9517,Benign melanocytic nevus 0.952; Basal cell carcinoma 0.032; Melanoma 0.012
+images/ISIC_8693147.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9647,Benign melanocytic nevus 0.965; Melanoma 0.029; Benign keratosis 0.006
+images/ISIC_8878967.jpg,Benign melanocytic nevus,Melanoma,0.9905,Melanoma 0.991; Benign melanocytic nevus 0.006; Benign keratosis 0.003
+images/ISIC_9072639.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9873,Benign melanocytic nevus 0.987; Melanoma 0.011; Benign keratosis 0.001
+images/ISIC_9114776.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.5929,Benign melanocytic nevus 0.593; Melanoma 0.358; Benign keratosis 0.040
+images/ISIC_9132494.jpg,Benign melanocytic nevus,Melanoma,0.5940,Melanoma 0.594; Benign melanocytic nevus 0.389; Benign keratosis 0.015
+images/ISIC_9144769.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9535,Benign melanocytic nevus 0.953; Benign keratosis 0.023; Basal cell carcinoma 0.009
+images/ISIC_9330230.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9959,Benign melanocytic nevus 0.996; Melanoma 0.004; Benign keratosis 0.000
+images/ISIC_9358630.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9994,Benign melanocytic nevus 0.999; Melanoma 0.001; Benign keratosis 0.000
+images/ISIC_9469079.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.8271,Benign melanocytic nevus 0.827; Benign keratosis 0.162; Melanoma 0.010
+images/ISIC_9527402.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.9358,Benign melanocytic nevus 0.936; Melanoma 0.063; Benign keratosis 0.001
+images/ISIC_9573206.jpg,Benign melanocytic nevus,Benign melanocytic nevus,0.7319,Benign melanocytic nevus 0.732; Benign keratosis 0.268; Melanoma 0.000
+images/ISIC_9704624.jpg,Benign melanocytic nevus,Melanoma,0.4388,Melanoma 0.439; Benign melanocytic nevus 0.379; Benign keratosis 0.182
+images/ISIC_9773404.jpg,Benign melanocytic nevus,Melanoma,0.4548,Melanoma 0.455; Benign melanocytic nevus 0.454; Benign keratosis 0.080
+images/ISIC_0011471.jpg,Melanoma,Melanoma,0.9784,Melanoma 0.978; Benign melanocytic nevus 0.010; Basal cell carcinoma 0.005
+images/ISIC_0011481.jpg,Melanoma,Benign melanocytic nevus,0.5947,Benign melanocytic nevus 0.595; Melanoma 0.405; Benign keratosis 0.000
+images/ISIC_0011495.jpg,Melanoma,Melanoma,0.9000,Melanoma 0.900; Benign melanocytic nevus 0.099; Basal cell carcinoma 0.001
+images/ISIC_0011506.jpg,Melanoma,Melanoma,0.5072,Melanoma 0.507; Benign melanocytic nevus 0.491; Benign keratosis 0.002
+images/ISIC_0011511.jpg,Melanoma,Benign melanocytic nevus,0.9687,Benign melanocytic nevus 0.969; Melanoma 0.020; Benign keratosis 0.011
+images/ISIC_0011579.jpg,Melanoma,Benign melanocytic nevus,0.9989,Benign melanocytic nevus 0.999; Melanoma 0.001; Benign keratosis 0.000
+images/ISIC_0011589.jpg,Melanoma,Benign melanocytic nevus,0.9907,Benign melanocytic nevus 0.991; Melanoma 0.008; Squamous cell carcinoma 0.001
+images/ISIC_0011659.jpg,Melanoma,Melanoma,0.8740,Melanoma 0.874; Benign melanocytic nevus 0.119; Basal cell carcinoma 0.005
+images/ISIC_0011895.jpg,Melanoma,Benign melanocytic nevus,0.7507,Benign melanocytic nevus 0.751; Melanoma 0.247; Benign keratosis 0.003
+images/ISIC_0011929.jpg,Melanoma,Melanoma,0.9881,Melanoma 0.988; Benign melanocytic nevus 0.011; Basal cell carcinoma 0.001
+images/ISIC_0011931.jpg,Melanoma,Melanoma,0.8566,Melanoma 0.857; Benign melanocytic nevus 0.134; Benign keratosis 0.008
+images/ISIC_0011947.jpg,Melanoma,Benign melanocytic nevus,0.9990,Benign melanocytic nevus 0.999; Melanoma 0.001; Benign keratosis 0.000
+images/ISIC_0012044.jpg,Melanoma,Benign melanocytic nevus,0.5578,Benign melanocytic nevus 0.558; Melanoma 0.319; Benign keratosis 0.100
+images/ISIC_0014790.jpg,Melanoma,Melanoma,0.9984,Melanoma 0.998; Benign melanocytic nevus 0.001; Benign keratosis 0.000
+images/ISIC_0014871.jpg,Melanoma,Melanoma,0.7776,Melanoma 0.778; Benign melanocytic nevus 0.198; Benign keratosis 0.023
+images/ISIC_0014931.jpg,Melanoma,Benign melanocytic nevus,0.9807,Benign melanocytic nevus 0.981; Melanoma 0.018; Benign keratosis 0.001
+images/ISIC_0015067.jpg,Melanoma,Melanoma,0.8951,Melanoma 0.895; Benign keratosis 0.102; Benign melanocytic nevus 0.003
+images/ISIC_0015079.jpg,Melanoma,Melanoma,0.7397,Melanoma 0.740; Benign melanocytic nevus 0.219; Squamous cell carcinoma 0.021
+images/ISIC_0015093.jpg,Melanoma,Benign melanocytic nevus,0.4671,Benign melanocytic nevus 0.467; Melanoma 0.427; Basal cell carcinoma 0.106
+images/ISIC_0015124.jpg,Melanoma,Benign melanocytic nevus,0.8199,Benign melanocytic nevus 0.820; Melanoma 0.180; Benign keratosis 0.000
+images/ISIC_0015145.jpg,Melanoma,Benign melanocytic nevus,0.6221,Benign melanocytic nevus 0.622; Melanoma 0.370; Benign keratosis 0.008
+images/ISIC_0015204.jpg,Melanoma,Melanoma,0.8335,Melanoma 0.834; Benign melanocytic nevus 0.160; Benign keratosis 0.006
+images/ISIC_0015246.jpg,Melanoma,Benign melanocytic nevus,0.9820,Benign melanocytic nevus 0.982; Melanoma 0.013; Benign keratosis 0.005
+images/ISIC_0015266.jpg,Melanoma,Benign melanocytic nevus,0.8857,Benign melanocytic nevus 0.886; Melanoma 0.098; Benign keratosis 0.015
+images/ISIC_0015316.jpg,Melanoma,Benign keratosis,0.7602,Benign keratosis 0.760; Benign melanocytic nevus 0.123; Melanoma 0.117
+images/ISIC_0015508.jpg,Melanoma,Benign melanocytic nevus,0.6009,Benign melanocytic nevus 0.601; Benign keratosis 0.229; Melanoma 0.162
+images/ISIC_0015522.jpg,Melanoma,Benign melanocytic nevus,0.9983,Benign melanocytic nevus 0.998; Melanoma 0.002; Benign keratosis 0.000
+images/ISIC_0015523.jpg,Melanoma,Benign melanocytic nevus,0.9877,Benign melanocytic nevus 0.988; Melanoma 0.012; Benign keratosis 0.000
+images/ISIC_0015565.jpg,Melanoma,Benign melanocytic nevus,0.9783,Benign melanocytic nevus 0.978; Melanoma 0.022; Squamous cell carcinoma 0.000
+images/ISIC_0235696.jpg,Melanoma,Benign melanocytic nevus,0.5163,Benign melanocytic nevus 0.516; Benign keratosis 0.329; Melanoma 0.062
+images/ISIC_0255566.jpg,Melanoma,Benign melanocytic nevus,0.6748,Benign melanocytic nevus 0.675; Melanoma 0.220; Basal cell carcinoma 0.070
+images/ISIC_0272509.jpg,Melanoma,Benign melanocytic nevus,0.7102,Benign melanocytic nevus 0.710; Melanoma 0.271; Benign keratosis 0.019
+images/ISIC_0333091.jpg,Melanoma,Melanoma,0.8906,Melanoma 0.891; Benign melanocytic nevus 0.043; Basal cell carcinoma 0.041
+images/ISIC_0369831.jpg,Melanoma,Melanoma,0.9985,Melanoma 0.999; Benign melanocytic nevus 0.001; Basal cell carcinoma 0.000
+images/ISIC_0391046.jpg,Melanoma,Melanoma,0.9867,Melanoma 0.987; Benign keratosis 0.012; Benign melanocytic nevus 0.001
+images/ISIC_0470699.jpg,Melanoma,Melanoma,0.9992,Melanoma 0.999; Benign keratosis 0.001; Benign melanocytic nevus 0.000
+images/ISIC_0481105.jpg,Melanoma,Melanoma,0.5412,Melanoma 0.541; Benign melanocytic nevus 0.429; Basal cell carcinoma 0.027
+images/ISIC_0504165.jpg,Melanoma,Melanoma,0.9977,Melanoma 0.998; Benign melanocytic nevus 0.002; Benign keratosis 0.000
+images/ISIC_0559335.jpg,Melanoma,Melanoma,0.9113,Melanoma 0.911; Benign melanocytic nevus 0.063; Squamous cell carcinoma 0.022
+images/ISIC_0638700.jpg,Melanoma,Basal cell carcinoma,0.8233,Basal cell carcinoma 0.823; Melanoma 0.082; Benign melanocytic nevus 0.059
+images/ISIC_0952472.jpg,Melanoma,Melanoma,0.9641,Melanoma 0.964; Benign melanocytic nevus 0.021; Benign keratosis 0.011
+images/ISIC_0961235.jpg,Melanoma,Benign melanocytic nevus,0.9599,Benign melanocytic nevus 0.960; Melanoma 0.040; Basal cell carcinoma 0.000
+images/ISIC_0971824.jpg,Melanoma,Benign melanocytic nevus,0.9530,Benign melanocytic nevus 0.953; Melanoma 0.047; Squamous cell carcinoma 0.000
+images/ISIC_0986600.jpg,Melanoma,Melanoma,0.9924,Melanoma 0.992; Benign melanocytic nevus 0.003; Benign keratosis 0.003
+images/ISIC_1113490.jpg,Melanoma,Melanoma,0.9967,Melanoma 0.997; Benign melanocytic nevus 0.002; Basal cell carcinoma 0.001
+images/ISIC_1330381.jpg,Melanoma,Melanoma,0.9041,Melanoma 0.904; Benign melanocytic nevus 0.093; Benign keratosis 0.001
+images/ISIC_1440985.jpg,Melanoma,Melanoma,0.9952,Melanoma 0.995; Benign melanocytic nevus 0.004; Basal cell carcinoma 0.001
+images/ISIC_1449628.jpg,Melanoma,Melanoma,0.9043,Melanoma 0.904; Benign melanocytic nevus 0.071; Benign keratosis 0.021
+images/ISIC_1560324.jpg,Melanoma,Benign melanocytic nevus,0.5765,Benign melanocytic nevus 0.576; Melanoma 0.312; Benign keratosis 0.056
+images/ISIC_1620401.jpg,Melanoma,Basal cell carcinoma,0.4582,Basal cell carcinoma 0.458; Melanoma 0.280; Benign melanocytic nevus 0.182
+images/ISIC_1666748.jpg,Melanoma,Benign melanocytic nevus,0.8705,Benign melanocytic nevus 0.871; Melanoma 0.127; Benign keratosis 0.001
+images/ISIC_1778959.jpg,Melanoma,Benign melanocytic nevus,0.7916,Benign melanocytic nevus 0.792; Melanoma 0.199; Benign keratosis 0.009
+images/ISIC_1785627.jpg,Melanoma,Benign melanocytic nevus,0.5402,Benign melanocytic nevus 0.540; Melanoma 0.459; Benign keratosis 0.001
+images/ISIC_1791643.jpg,Melanoma,Melanoma,0.6489,Melanoma 0.649; Benign keratosis 0.222; Basal cell carcinoma 0.068
+images/ISIC_2070728.jpg,Melanoma,Melanoma,0.9521,Melanoma 0.952; Benign melanocytic nevus 0.038; Benign keratosis 0.008
+images/ISIC_2071966.jpg,Melanoma,Melanoma,0.5832,Melanoma 0.583; Squamous cell carcinoma 0.315; Benign melanocytic nevus 0.048
+images/ISIC_2079571.jpg,Melanoma,Benign melanocytic nevus,0.4492,Benign melanocytic nevus 0.449; Melanoma 0.296; Basal cell carcinoma 0.155
+images/ISIC_2126660.jpg,Melanoma,Melanoma,0.9997,Melanoma 1.000; Benign melanocytic nevus 0.000; Benign keratosis 0.000
+images/ISIC_2261128.jpg,Melanoma,Melanoma,0.6367,Melanoma 0.637; Benign melanocytic nevus 0.215; Basal cell carcinoma 0.148
+images/ISIC_2306349.jpg,Melanoma,Melanoma,0.8857,Melanoma 0.886; Benign melanocytic nevus 0.104; Benign keratosis 0.010
+images/ISIC_2318474.jpg,Melanoma,Benign melanocytic nevus,0.9820,Benign melanocytic nevus 0.982; Melanoma 0.017; Benign keratosis 0.001
+images/ISIC_2724529.jpg,Melanoma,Melanoma,0.9599,Melanoma 0.960; Benign keratosis 0.023; Benign melanocytic nevus 0.015
+images/ISIC_2763265.jpg,Melanoma,Benign melanocytic nevus,0.8861,Benign melanocytic nevus 0.886; Melanoma 0.114; Basal cell carcinoma 0.000
+images/ISIC_2792717.jpg,Melanoma,Melanoma,0.9750,Melanoma 0.975; Benign melanocytic nevus 0.025; Benign keratosis 0.000
+images/ISIC_2844539.jpg,Melanoma,Melanoma,0.5193,Melanoma 0.519; Basal cell carcinoma 0.238; Benign melanocytic nevus 0.179
+images/ISIC_2895555.jpg,Melanoma,Benign melanocytic nevus,0.8435,Benign melanocytic nevus 0.844; Melanoma 0.149; Squamous cell carcinoma 0.006
+images/ISIC_2961790.jpg,Melanoma,Squamous cell carcinoma,0.8378,Squamous cell carcinoma 0.838; Benign keratosis 0.075; Benign melanocytic nevus 0.070
+images/ISIC_3016243.jpg,Melanoma,Melanoma,0.7586,Melanoma 0.759; Benign melanocytic nevus 0.141; Benign keratosis 0.083
+images/ISIC_3023646.jpg,Melanoma,Squamous cell carcinoma,0.5261,Squamous cell carcinoma 0.526; Basal cell carcinoma 0.447; Benign keratosis 0.025
+images/ISIC_3084312.jpg,Melanoma,Benign melanocytic nevus,0.5663,Benign melanocytic nevus 0.566; Melanoma 0.432; Squamous cell carcinoma 0.001
+images/ISIC_3301933.jpg,Melanoma,Melanoma,0.8843,Melanoma 0.884; Benign melanocytic nevus 0.109; Benign keratosis 0.004
+images/ISIC_3719985.jpg,Melanoma,Melanoma,0.6135,Melanoma 0.614; Benign keratosis 0.186; Basal cell carcinoma 0.137
+images/ISIC_4118006.jpg,Melanoma,Melanoma,0.7022,Melanoma 0.702; Benign melanocytic nevus 0.144; Basal cell carcinoma 0.089
+images/ISIC_4230049.jpg,Melanoma,Melanoma,0.9949,Melanoma 0.995; Benign melanocytic nevus 0.004; Benign keratosis 0.000
+images/ISIC_4377208.jpg,Melanoma,Melanoma,0.9831,Melanoma 0.983; Benign keratosis 0.008; Benign melanocytic nevus 0.007
+images/ISIC_4572891.jpg,Melanoma,Benign keratosis,0.7247,Benign keratosis 0.725; Squamous cell carcinoma 0.204; Basal cell carcinoma 0.055
+images/ISIC_4851366.jpg,Melanoma,Melanoma,0.5226,Melanoma 0.523; Benign melanocytic nevus 0.302; Basal cell carcinoma 0.094
+images/ISIC_5052908.jpg,Melanoma,Benign keratosis,0.7442,Benign keratosis 0.744; Benign melanocytic nevus 0.245; Melanoma 0.009
+images/ISIC_5247508.jpg,Melanoma,Melanoma,0.8563,Melanoma 0.856; Benign melanocytic nevus 0.128; Squamous cell carcinoma 0.007
+images/ISIC_5331102.jpg,Melanoma,Benign melanocytic nevus,0.9788,Benign melanocytic nevus 0.979; Melanoma 0.019; Benign keratosis 0.002
+images/ISIC_5581297.jpg,Melanoma,Melanoma,0.9848,Melanoma 0.985; Benign melanocytic nevus 0.015; Squamous cell carcinoma 0.000
+images/ISIC_5602826.jpg,Melanoma,Melanoma,0.9986,Melanoma 0.999; Benign melanocytic nevus 0.001; Squamous cell carcinoma 0.000
+images/ISIC_5829938.jpg,Melanoma,Melanoma,0.9822,Melanoma 0.982; Benign melanocytic nevus 0.018; Basal cell carcinoma 0.000
+images/ISIC_6017985.jpg,Melanoma,Benign melanocytic nevus,0.9521,Benign melanocytic nevus 0.952; Melanoma 0.047; Squamous cell carcinoma 0.000
+images/ISIC_6099563.jpg,Melanoma,Benign melanocytic nevus,0.7794,Benign melanocytic nevus 0.779; Melanoma 0.219; Benign keratosis 0.001
+images/ISIC_6110888.jpg,Melanoma,Melanoma,0.9981,Melanoma 0.998; Benign melanocytic nevus 0.001; Squamous cell carcinoma 0.000
+images/ISIC_6230191.jpg,Melanoma,Benign melanocytic nevus,0.9890,Benign melanocytic nevus 0.989; Melanoma 0.011; Benign keratosis 0.000
+images/ISIC_6248008.jpg,Melanoma,Melanoma,0.9950,Melanoma 0.995; Benign melanocytic nevus 0.003; Squamous cell carcinoma 0.001
+images/ISIC_6519116.jpg,Melanoma,Melanoma,0.9930,Melanoma 0.993; Benign keratosis 0.005; Benign melanocytic nevus 0.002
+images/ISIC_6526489.jpg,Melanoma,Melanoma,0.8693,Melanoma 0.869; Benign melanocytic nevus 0.130; Benign keratosis 0.001
+images/ISIC_6556373.jpg,Melanoma,Melanoma,0.6772,Melanoma 0.677; Benign melanocytic nevus 0.319; Basal cell carcinoma 0.003
+images/ISIC_6720909.jpg,Melanoma,Benign melanocytic nevus,0.9087,Benign melanocytic nevus 0.909; Melanoma 0.069; Benign keratosis 0.022
+images/ISIC_6724629.jpg,Melanoma,Melanoma,0.8087,Melanoma 0.809; Benign keratosis 0.184; Benign melanocytic nevus 0.005
+images/ISIC_6751174.jpg,Melanoma,Benign melanocytic nevus,0.8119,Benign melanocytic nevus 0.812; Melanoma 0.184; Benign keratosis 0.004
+images/ISIC_6904082.jpg,Melanoma,Melanoma,0.9969,Melanoma 0.997; Benign melanocytic nevus 0.002; Benign keratosis 0.001
+images/ISIC_6971606.jpg,Melanoma,Melanoma,0.9102,Melanoma 0.910; Benign melanocytic nevus 0.090; Benign keratosis 0.000
+images/ISIC_7062201.jpg,Melanoma,Basal cell carcinoma,0.6900,Basal cell carcinoma 0.690; Squamous cell carcinoma 0.139; Benign keratosis 0.101
+images/ISIC_7075474.jpg,Melanoma,Benign melanocytic nevus,0.9542,Benign melanocytic nevus 0.954; Melanoma 0.043; Benign keratosis 0.001
+images/ISIC_7202197.jpg,Melanoma,Melanoma,0.5833,Melanoma 0.583; Benign keratosis 0.414; Basal cell carcinoma 0.001
+images/ISIC_7242384.jpg,Melanoma,Benign melanocytic nevus,0.5197,Benign melanocytic nevus 0.520; Benign keratosis 0.308; Melanoma 0.162
+images/ISIC_7317801.jpg,Melanoma,Melanoma,0.9705,Melanoma 0.971; Benign melanocytic nevus 0.029; Benign keratosis 0.000
+images/ISIC_7346228.jpg,Melanoma,Benign melanocytic nevus,0.6348,Benign melanocytic nevus 0.635; Squamous cell carcinoma 0.252; Benign keratosis 0.065
+images/ISIC_7346491.jpg,Melanoma,Benign melanocytic nevus,0.9998,Benign melanocytic nevus 1.000; Melanoma 0.000; Benign keratosis 0.000
+images/ISIC_7466678.jpg,Melanoma,Melanoma,0.9930,Melanoma 0.993; Benign keratosis 0.003; Basal cell carcinoma 0.002
+images/ISIC_7536704.jpg,Melanoma,Melanoma,0.9189,Melanoma 0.919; Benign melanocytic nevus 0.073; Squamous cell carcinoma 0.004
+images/ISIC_7748311.jpg,Melanoma,Melanoma,0.9585,Melanoma 0.959; Benign melanocytic nevus 0.041; Benign keratosis 0.000
+images/ISIC_7800750.jpg,Melanoma,Benign melanocytic nevus,0.5892,Benign melanocytic nevus 0.589; Melanoma 0.411; Benign keratosis 0.000
+images/ISIC_7844825.jpg,Melanoma,Melanoma,0.9999,Melanoma 1.000; Benign melanocytic nevus 0.000; Squamous cell carcinoma 0.000
+images/ISIC_8011058.jpg,Melanoma,Melanoma,0.9843,Melanoma 0.984; Benign melanocytic nevus 0.015; Benign keratosis 0.001
+images/ISIC_8027280.jpg,Melanoma,Benign melanocytic nevus,0.9674,Benign melanocytic nevus 0.967; Melanoma 0.028; Basal cell carcinoma 0.004
+images/ISIC_8078528.jpg,Melanoma,Benign melanocytic nevus,0.6612,Benign melanocytic nevus 0.661; Melanoma 0.331; Benign keratosis 0.006
+images/ISIC_8109696.jpg,Melanoma,Melanoma,0.3729,Melanoma 0.373; Basal cell carcinoma 0.368; Benign keratosis 0.143
+images/ISIC_8172964.jpg,Melanoma,Melanoma,0.4236,Melanoma 0.424; Benign keratosis 0.363; Benign melanocytic nevus 0.206
+images/ISIC_8230318.jpg,Melanoma,Melanoma,0.9744,Melanoma 0.974; Basal cell carcinoma 0.011; Benign melanocytic nevus 0.007
+images/ISIC_8238755.jpg,Melanoma,Benign melanocytic nevus,0.8894,Benign melanocytic nevus 0.889; Melanoma 0.110; Benign keratosis 0.000
+images/ISIC_8281208.jpg,Melanoma,Melanoma,0.8349,Melanoma 0.835; Benign melanocytic nevus 0.120; Benign keratosis 0.041
+images/ISIC_8325226.jpg,Melanoma,Melanoma,0.9437,Melanoma 0.944; Benign keratosis 0.036; Benign melanocytic nevus 0.018
+images/ISIC_8414609.jpg,Melanoma,Benign melanocytic nevus,0.7207,Benign melanocytic nevus 0.721; Melanoma 0.279; Benign keratosis 0.000
+images/ISIC_8417873.jpg,Melanoma,Melanoma,0.9986,Melanoma 0.999; Benign melanocytic nevus 0.001; Benign keratosis 0.000
+images/ISIC_8527092.jpg,Melanoma,Melanoma,0.8834,Melanoma 0.883; Benign melanocytic nevus 0.109; Benign keratosis 0.004
+images/ISIC_8678583.jpg,Melanoma,Melanoma,0.9932,Melanoma 0.993; Benign melanocytic nevus 0.007; Benign keratosis 0.000
+images/ISIC_8833575.jpg,Melanoma,Melanoma,0.9429,Melanoma 0.943; Benign keratosis 0.035; Benign melanocytic nevus 0.022
+images/ISIC_8951909.jpg,Melanoma,Benign keratosis,0.7076,Benign keratosis 0.708; Benign melanocytic nevus 0.255; Melanoma 0.036
+images/ISIC_9022005.jpg,Melanoma,Benign melanocytic nevus,0.3486,Benign melanocytic nevus 0.349; Benign keratosis 0.345; Melanoma 0.259
+images/ISIC_9101762.jpg,Melanoma,Benign melanocytic nevus,0.7674,Benign melanocytic nevus 0.767; Melanoma 0.232; Benign keratosis 0.000
+images/ISIC_9187524.jpg,Melanoma,Benign keratosis,0.5865,Benign keratosis 0.587; Squamous cell carcinoma 0.298; Basal cell carcinoma 0.054
+images/ISIC_9517555.jpg,Melanoma,Melanoma,0.9647,Melanoma 0.965; Squamous cell carcinoma 0.020; Benign melanocytic nevus 0.014
+images/ISIC_9571842.jpg,Melanoma,Melanoma,0.8931,Melanoma 0.893; Benign keratosis 0.049; Squamous cell carcinoma 0.046
+images/ISIC_9842982.jpg,Melanoma,Benign melanocytic nevus,0.9402,Benign melanocytic nevus 0.940; Melanoma 0.059; Benign keratosis 0.001
+images/ISIC_9930189.jpg,Melanoma,Melanoma,0.9829,Melanoma 0.983; Benign melanocytic nevus 0.016; Benign keratosis 0.001
+images/ISIC_9941666.jpg,Melanoma,Melanoma,0.9512,Melanoma 0.951; Benign melanocytic nevus 0.023; Squamous cell carcinoma 0.015
+images/ISIC_9980216.jpg,Melanoma,Squamous cell carcinoma,0.9045,Squamous cell carcinoma 0.904; Melanoma 0.063; Basal cell carcinoma 0.022
+images/ISIC_0012830.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.9739,Squamous cell carcinoma 0.974; Benign keratosis 0.025; Benign melanocytic nevus 0.000
+images/ISIC_0012857.jpg,Squamous cell carcinoma,Benign keratosis,0.6232,Benign keratosis 0.623; Squamous cell carcinoma 0.377; Basal cell carcinoma 0.000
+images/ISIC_0012861.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.9717,Squamous cell carcinoma 0.972; Benign keratosis 0.028; Benign melanocytic nevus 0.000
+images/ISIC_0012908.jpg,Squamous cell carcinoma,Basal cell carcinoma,0.9735,Basal cell carcinoma 0.974; Squamous cell carcinoma 0.025; Melanoma 0.001
+images/ISIC_0013050.jpg,Squamous cell carcinoma,Basal cell carcinoma,0.9030,Basal cell carcinoma 0.903; Benign keratosis 0.089; Squamous cell carcinoma 0.004
+images/ISIC_0013068.jpg,Squamous cell carcinoma,Benign keratosis,0.6461,Benign keratosis 0.646; Basal cell carcinoma 0.148; Squamous cell carcinoma 0.134
+images/ISIC_0013111.jpg,Squamous cell carcinoma,Benign keratosis,0.6268,Benign keratosis 0.627; Squamous cell carcinoma 0.359; Benign melanocytic nevus 0.013
+images/ISIC_0013386.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.9726,Squamous cell carcinoma 0.973; Basal cell carcinoma 0.024; Benign keratosis 0.003
+images/ISIC_0013436.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.9921,Squamous cell carcinoma 0.992; Benign keratosis 0.008; Melanoma 0.000
+images/ISIC_0013507.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.9881,Squamous cell carcinoma 0.988; Benign keratosis 0.008; Melanoma 0.004
+images/ISIC_0013508.jpg,Squamous cell carcinoma,Basal cell carcinoma,0.8332,Basal cell carcinoma 0.833; Squamous cell carcinoma 0.166; Benign melanocytic nevus 0.001
+images/ISIC_0013509.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.9983,Squamous cell carcinoma 0.998; Benign keratosis 0.002; Benign melanocytic nevus 0.000
+images/ISIC_0013515.jpg,Squamous cell carcinoma,Benign keratosis,0.4955,Benign keratosis 0.496; Squamous cell carcinoma 0.349; Basal cell carcinoma 0.092
+images/ISIC_0013587.jpg,Squamous cell carcinoma,Benign keratosis,0.9006,Benign keratosis 0.901; Squamous cell carcinoma 0.080; Benign melanocytic nevus 0.011
+images/ISIC_0013614.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.9870,Squamous cell carcinoma 0.987; Benign keratosis 0.011; Basal cell carcinoma 0.002
+images/ISIC_0013694.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.6378,Squamous cell carcinoma 0.638; Benign melanocytic nevus 0.167; Benign keratosis 0.166
+images/ISIC_0013743.jpg,Squamous cell carcinoma,Benign keratosis,0.6759,Benign keratosis 0.676; Squamous cell carcinoma 0.323; Benign melanocytic nevus 0.001
+images/ISIC_0013887.jpg,Squamous cell carcinoma,Benign keratosis,0.8116,Benign keratosis 0.812; Squamous cell carcinoma 0.188; Basal cell carcinoma 0.000
+images/ISIC_0014052.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.8646,Squamous cell carcinoma 0.865; Benign keratosis 0.131; Basal cell carcinoma 0.002
+images/ISIC_0014200.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.9837,Squamous cell carcinoma 0.984; Benign keratosis 0.016; Basal cell carcinoma 0.000
+images/ISIC_0014224.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.8119,Squamous cell carcinoma 0.812; Basal cell carcinoma 0.102; Benign keratosis 0.051
+images/ISIC_0014267.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.9178,Squamous cell carcinoma 0.918; Benign keratosis 0.081; Basal cell carcinoma 0.001
+images/ISIC_0014334.jpg,Squamous cell carcinoma,Benign keratosis,0.9601,Benign keratosis 0.960; Squamous cell carcinoma 0.038; Benign melanocytic nevus 0.002
+images/ISIC_0014340.jpg,Squamous cell carcinoma,Benign keratosis,0.9200,Benign keratosis 0.920; Squamous cell carcinoma 0.069; Melanoma 0.005
+images/ISIC_0014355.jpg,Squamous cell carcinoma,Benign keratosis,0.5274,Benign keratosis 0.527; Basal cell carcinoma 0.376; Melanoma 0.065
+images/ISIC_0014383.jpg,Squamous cell carcinoma,Benign melanocytic nevus,0.4803,Benign melanocytic nevus 0.480; Benign keratosis 0.378; Melanoma 0.087
+images/ISIC_0014415.jpg,Squamous cell carcinoma,Squamous cell carcinoma,1.0000,Squamous cell carcinoma 1.000; Benign keratosis 0.000; Melanoma 0.000
+images/ISIC_0014416.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.6210,Squamous cell carcinoma 0.621; Basal cell carcinoma 0.186; Benign keratosis 0.178
+images/ISIC_0014484.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.7653,Squamous cell carcinoma 0.765; Benign keratosis 0.235; Melanoma 0.000
+images/ISIC_0024539.jpg,Squamous cell carcinoma,Benign keratosis,0.8098,Benign keratosis 0.810; Squamous cell carcinoma 0.186; Basal cell carcinoma 0.004
+images/ISIC_0024843.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.9171,Squamous cell carcinoma 0.917; Melanoma 0.059; Benign keratosis 0.018
+images/ISIC_0024923.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.9925,Squamous cell carcinoma 0.993; Benign keratosis 0.007; Basal cell carcinoma 0.000
+images/ISIC_0025089.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.7304,Squamous cell carcinoma 0.730; Melanoma 0.245; Benign keratosis 0.022
+images/ISIC_0025331.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.9981,Squamous cell carcinoma 0.998; Benign keratosis 0.002; Melanoma 0.000
+images/ISIC_0026411.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.9856,Squamous cell carcinoma 0.986; Benign keratosis 0.009; Basal cell carcinoma 0.003
+images/ISIC_0027343.jpg,Squamous cell carcinoma,Benign melanocytic nevus,0.9967,Benign melanocytic nevus 0.997; Benign keratosis 0.001; Squamous cell carcinoma 0.001
+images/ISIC_0028224.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.8064,Squamous cell carcinoma 0.806; Basal cell carcinoma 0.193; Benign keratosis 0.001
+images/ISIC_0029279.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.9683,Squamous cell carcinoma 0.968; Melanoma 0.025; Benign keratosis 0.005
+images/ISIC_0029811.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.9837,Squamous cell carcinoma 0.984; Basal cell carcinoma 0.016; Benign keratosis 0.000
+images/ISIC_0030158.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.9513,Squamous cell carcinoma 0.951; Basal cell carcinoma 0.048; Benign keratosis 0.000
+images/ISIC_0030245.jpg,Squamous cell carcinoma,Basal cell carcinoma,0.7314,Basal cell carcinoma 0.731; Squamous cell carcinoma 0.138; Melanoma 0.115
+images/ISIC_0030707.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.9809,Squamous cell carcinoma 0.981; Basal cell carcinoma 0.016; Benign keratosis 0.002
+images/ISIC_0030986.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.9995,Squamous cell carcinoma 0.999; Basal cell carcinoma 0.000; Melanoma 0.000
+images/ISIC_0031692.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.8991,Squamous cell carcinoma 0.899; Melanoma 0.061; Basal cell carcinoma 0.026
+images/ISIC_0032329.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.7988,Squamous cell carcinoma 0.799; Basal cell carcinoma 0.179; Melanoma 0.019
+images/ISIC_0034669.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.9494,Squamous cell carcinoma 0.949; Melanoma 0.031; Benign keratosis 0.010
+images/ISIC_0035626.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.9923,Squamous cell carcinoma 0.992; Benign keratosis 0.008; Basal cell carcinoma 0.000
+images/ISIC_0035842.jpg,Squamous cell carcinoma,Melanoma,0.6997,Melanoma 0.700; Benign melanocytic nevus 0.277; Squamous cell carcinoma 0.020
+images/ISIC_0053457.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.7060,Squamous cell carcinoma 0.706; Melanoma 0.277; Basal cell carcinoma 0.012
+images/ISIC_0055692.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.7353,Squamous cell carcinoma 0.735; Benign keratosis 0.246; Basal cell carcinoma 0.019
+images/ISIC_0055712.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.7776,Squamous cell carcinoma 0.778; Basal cell carcinoma 0.217; Melanoma 0.003
+images/ISIC_0057121.jpg,Squamous cell carcinoma,Benign keratosis,0.9955,Benign keratosis 0.996; Squamous cell carcinoma 0.004; Melanoma 0.000
+images/ISIC_0057610.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.8057,Squamous cell carcinoma 0.806; Benign keratosis 0.112; Basal cell carcinoma 0.081
+images/ISIC_0058305.jpg,Squamous cell carcinoma,Benign keratosis,0.8787,Benign keratosis 0.879; Melanoma 0.063; Basal cell carcinoma 0.045
+images/ISIC_0058659.jpg,Squamous cell carcinoma,Benign keratosis,0.5824,Benign keratosis 0.582; Basal cell carcinoma 0.400; Squamous cell carcinoma 0.015
+images/ISIC_0059164.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.7055,Squamous cell carcinoma 0.705; Basal cell carcinoma 0.285; Benign keratosis 0.008
+images/ISIC_0060035.jpg,Squamous cell carcinoma,Benign keratosis,0.6003,Benign keratosis 0.600; Basal cell carcinoma 0.326; Squamous cell carcinoma 0.073
+images/ISIC_0060830.jpg,Squamous cell carcinoma,Benign keratosis,0.5655,Benign keratosis 0.566; Basal cell carcinoma 0.347; Squamous cell carcinoma 0.058
+images/ISIC_0061817.jpg,Squamous cell carcinoma,Benign keratosis,0.9479,Benign keratosis 0.948; Melanoma 0.024; Basal cell carcinoma 0.018
+images/ISIC_0062362.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.4354,Squamous cell carcinoma 0.435; Benign keratosis 0.271; Basal cell carcinoma 0.243
+images/ISIC_0063113.jpg,Squamous cell carcinoma,Basal cell carcinoma,0.7425,Basal cell carcinoma 0.743; Benign keratosis 0.243; Squamous cell carcinoma 0.015
+images/ISIC_0064016.jpg,Squamous cell carcinoma,Benign keratosis,0.8286,Benign keratosis 0.829; Squamous cell carcinoma 0.136; Basal cell carcinoma 0.033
+images/ISIC_0064522.jpg,Squamous cell carcinoma,Benign keratosis,0.6866,Benign keratosis 0.687; Basal cell carcinoma 0.222; Squamous cell carcinoma 0.091
+images/ISIC_0067075.jpg,Squamous cell carcinoma,Benign keratosis,0.6992,Benign keratosis 0.699; Squamous cell carcinoma 0.256; Basal cell carcinoma 0.043
+images/ISIC_0069388.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.5253,Squamous cell carcinoma 0.525; Benign keratosis 0.444; Basal cell carcinoma 0.030
+images/ISIC_0069419.jpg,Squamous cell carcinoma,Benign keratosis,0.5021,Benign keratosis 0.502; Squamous cell carcinoma 0.403; Basal cell carcinoma 0.081
+images/ISIC_0070155.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.7268,Squamous cell carcinoma 0.727; Basal cell carcinoma 0.271; Benign keratosis 0.002
+images/ISIC_0071023.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.7499,Squamous cell carcinoma 0.750; Melanoma 0.125; Benign keratosis 0.099
+images/ISIC_0071077.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.6249,Squamous cell carcinoma 0.625; Basal cell carcinoma 0.248; Benign keratosis 0.126
+images/ISIC_0072347.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.4584,Squamous cell carcinoma 0.458; Basal cell carcinoma 0.395; Benign keratosis 0.146
+images/ISIC_0072808.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.8994,Squamous cell carcinoma 0.899; Basal cell carcinoma 0.086; Benign keratosis 0.014
+images/ISIC_0204717.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.9851,Squamous cell carcinoma 0.985; Benign keratosis 0.014; Basal cell carcinoma 0.001
+images/ISIC_0224810.jpg,Squamous cell carcinoma,Melanoma,0.9465,Melanoma 0.947; Benign melanocytic nevus 0.048; Benign keratosis 0.004
+images/ISIC_0780574.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.7208,Squamous cell carcinoma 0.721; Melanoma 0.162; Benign keratosis 0.084
+images/ISIC_1056095.jpg,Squamous cell carcinoma,Benign keratosis,0.7667,Benign keratosis 0.767; Squamous cell carcinoma 0.232; Basal cell carcinoma 0.001
+images/ISIC_1160288.jpg,Squamous cell carcinoma,Basal cell carcinoma,0.8096,Basal cell carcinoma 0.810; Benign keratosis 0.099; Squamous cell carcinoma 0.091
+images/ISIC_2144270.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.7072,Squamous cell carcinoma 0.707; Benign keratosis 0.284; Melanoma 0.006
+images/ISIC_2199762.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.9928,Squamous cell carcinoma 0.993; Basal cell carcinoma 0.005; Benign keratosis 0.001
+images/ISIC_2273572.jpg,Squamous cell carcinoma,Benign keratosis,0.7193,Benign keratosis 0.719; Basal cell carcinoma 0.174; Benign melanocytic nevus 0.077
+images/ISIC_2698174.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.9143,Squamous cell carcinoma 0.914; Benign keratosis 0.071; Basal cell carcinoma 0.014
+images/ISIC_2869797.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.9893,Squamous cell carcinoma 0.989; Benign keratosis 0.004; Melanoma 0.004
+images/ISIC_3113033.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.9945,Squamous cell carcinoma 0.994; Benign keratosis 0.003; Basal cell carcinoma 0.002
+images/ISIC_3124231.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.8449,Squamous cell carcinoma 0.845; Basal cell carcinoma 0.155; Benign keratosis 0.000
+images/ISIC_3211877.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.5516,Squamous cell carcinoma 0.552; Basal cell carcinoma 0.441; Benign keratosis 0.004
+images/ISIC_3265655.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.6806,Squamous cell carcinoma 0.681; Melanoma 0.280; Benign keratosis 0.039
+images/ISIC_3429549.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.9450,Squamous cell carcinoma 0.945; Basal cell carcinoma 0.047; Benign keratosis 0.006
+images/ISIC_3659324.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.9985,Squamous cell carcinoma 0.999; Benign keratosis 0.001; Basal cell carcinoma 0.000
+images/ISIC_3743174.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.8771,Squamous cell carcinoma 0.877; Basal cell carcinoma 0.120; Benign keratosis 0.003
+images/ISIC_3885747.jpg,Squamous cell carcinoma,Basal cell carcinoma,0.6431,Basal cell carcinoma 0.643; Squamous cell carcinoma 0.347; Benign keratosis 0.009
+images/ISIC_3975783.jpg,Squamous cell carcinoma,Benign keratosis,0.9920,Benign keratosis 0.992; Squamous cell carcinoma 0.004; Melanoma 0.003
+images/ISIC_4042132.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.8262,Squamous cell carcinoma 0.826; Benign keratosis 0.108; Basal cell carcinoma 0.031
+images/ISIC_4075850.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.9475,Squamous cell carcinoma 0.948; Basal cell carcinoma 0.039; Benign keratosis 0.013
+images/ISIC_4103339.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.6784,Squamous cell carcinoma 0.678; Basal cell carcinoma 0.298; Melanoma 0.018
+images/ISIC_4235290.jpg,Squamous cell carcinoma,Basal cell carcinoma,0.7371,Basal cell carcinoma 0.737; Squamous cell carcinoma 0.244; Benign keratosis 0.019
+images/ISIC_4390920.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.5080,Squamous cell carcinoma 0.508; Basal cell carcinoma 0.469; Benign keratosis 0.017
+images/ISIC_4735258.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.8936,Squamous cell carcinoma 0.894; Benign keratosis 0.103; Melanoma 0.002
+images/ISIC_4738070.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.8817,Squamous cell carcinoma 0.882; Melanoma 0.095; Basal cell carcinoma 0.015
+images/ISIC_4929247.jpg,Squamous cell carcinoma,Benign keratosis,0.7226,Benign keratosis 0.723; Squamous cell carcinoma 0.275; Basal cell carcinoma 0.002
+images/ISIC_5050587.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.8063,Squamous cell carcinoma 0.806; Basal cell carcinoma 0.156; Benign keratosis 0.037
+images/ISIC_5140276.jpg,Squamous cell carcinoma,Basal cell carcinoma,0.5011,Basal cell carcinoma 0.501; Melanoma 0.488; Squamous cell carcinoma 0.009
+images/ISIC_5630379.jpg,Squamous cell carcinoma,Basal cell carcinoma,0.9793,Basal cell carcinoma 0.979; Benign keratosis 0.018; Squamous cell carcinoma 0.002
+images/ISIC_5833236.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.9928,Squamous cell carcinoma 0.993; Basal cell carcinoma 0.005; Benign keratosis 0.002
+images/ISIC_5856068.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.8675,Squamous cell carcinoma 0.868; Benign keratosis 0.122; Basal cell carcinoma 0.007
+images/ISIC_6539237.jpg,Squamous cell carcinoma,Basal cell carcinoma,0.6076,Basal cell carcinoma 0.608; Squamous cell carcinoma 0.392; Benign keratosis 0.000
+images/ISIC_6623298.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.9998,Squamous cell carcinoma 1.000; Basal cell carcinoma 0.000; Benign keratosis 0.000
+images/ISIC_6908533.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.9599,Squamous cell carcinoma 0.960; Benign keratosis 0.030; Basal cell carcinoma 0.009
+images/ISIC_6990978.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.9956,Squamous cell carcinoma 0.996; Basal cell carcinoma 0.004; Benign keratosis 0.000
+images/ISIC_7184709.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.8646,Squamous cell carcinoma 0.865; Basal cell carcinoma 0.107; Benign keratosis 0.027
+images/ISIC_7382992.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.9409,Squamous cell carcinoma 0.941; Benign keratosis 0.045; Basal cell carcinoma 0.013
+images/ISIC_7388680.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.7151,Squamous cell carcinoma 0.715; Melanoma 0.238; Benign melanocytic nevus 0.019
+images/ISIC_7393792.jpg,Squamous cell carcinoma,Benign keratosis,0.9158,Benign keratosis 0.916; Squamous cell carcinoma 0.076; Melanoma 0.007
+images/ISIC_7560813.jpg,Squamous cell carcinoma,Basal cell carcinoma,0.7591,Basal cell carcinoma 0.759; Benign melanocytic nevus 0.145; Melanoma 0.081
+images/ISIC_7614085.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.9743,Squamous cell carcinoma 0.974; Benign keratosis 0.021; Basal cell carcinoma 0.004
+images/ISIC_7738029.jpg,Squamous cell carcinoma,Basal cell carcinoma,0.9933,Basal cell carcinoma 0.993; Squamous cell carcinoma 0.003; Benign melanocytic nevus 0.002
+images/ISIC_7742545.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.9691,Squamous cell carcinoma 0.969; Basal cell carcinoma 0.019; Benign keratosis 0.012
+images/ISIC_8020571.jpg,Squamous cell carcinoma,Benign keratosis,0.5000,Benign keratosis 0.500; Squamous cell carcinoma 0.391; Benign melanocytic nevus 0.070
+images/ISIC_8220302.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.9904,Squamous cell carcinoma 0.990; Basal cell carcinoma 0.005; Benign keratosis 0.004
+images/ISIC_8338464.jpg,Squamous cell carcinoma,Benign keratosis,0.6476,Benign keratosis 0.648; Squamous cell carcinoma 0.229; Melanoma 0.069
+images/ISIC_8457494.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.9621,Squamous cell carcinoma 0.962; Benign melanocytic nevus 0.026; Benign keratosis 0.005
+images/ISIC_8659657.jpg,Squamous cell carcinoma,Benign keratosis,0.9816,Benign keratosis 0.982; Squamous cell carcinoma 0.018; Melanoma 0.000
+images/ISIC_8793565.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.7033,Squamous cell carcinoma 0.703; Melanoma 0.261; Basal cell carcinoma 0.023
+images/ISIC_9005347.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.7054,Squamous cell carcinoma 0.705; Benign keratosis 0.201; Basal cell carcinoma 0.094
+images/ISIC_9090562.jpg,Squamous cell carcinoma,Benign keratosis,0.9839,Benign keratosis 0.984; Squamous cell carcinoma 0.013; Melanoma 0.002
+images/ISIC_9977374.jpg,Squamous cell carcinoma,Squamous cell carcinoma,0.8308,Squamous cell carcinoma 0.831; Benign keratosis 0.153; Basal cell carcinoma 0.008

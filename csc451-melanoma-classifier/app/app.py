@@ -1,10 +1,16 @@
+import json
 import os
+import shutil
 from pathlib import Path
+from urllib.request import urlopen
 
 import streamlit as st
 
 from dataset import audit_dataset
 from model import decode_image, load_model, predict
+
+
+MODEL_CARD = Path(__file__).with_name("model_card.json")
 
 
 @st.cache_resource(show_spinner="Loading model")
@@ -13,20 +19,53 @@ def cached_model(path, file_version):
     return load_model(path)
 
 
+@st.cache_resource(show_spinner="Downloading model weights")
+def download_checkpoint(url: str, path: Path):
+    """Fetch the weights once per container; they live outside the repo (GitHub limits large files)."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    partial = path.with_suffix(".part")
+    with urlopen(url, timeout=120) as response, partial.open("wb") as stream:
+        shutil.copyfileobj(response, stream)
+    partial.replace(path)  # load_model() still validates the file before it is used
+
+
+def render_about(model):
+    with st.expander("About this model", expanded=True):
+        card = json.loads(MODEL_CARD.read_text(encoding="utf-8")) if MODEL_CARD.is_file() else {}
+        if card:
+            st.markdown(f"**Trained on** {card['trained_on']}")
+            st.markdown(f"**Test score** {card['test_score']}")
+            st.markdown(f"**Known weakness** {card['weakness']}")
+        else:
+            st.write("The team’s five-class model uses ResNet-18 with 224 × 224 inputs. Image quality "
+                     "and differences between cameras or skin tones can affect how it performs.")
+        metrics = getattr(model, "validation_metrics", None) or {}
+        if metrics:
+            st.caption(" · ".join(f"{label} {metrics[name]:.1%}" for name, label in (
+                ("accuracy", "Validation accuracy"),
+                ("macro_f1", "Validation macro-F1"),
+                ("melanoma_recall", "Validation melanoma recall"),
+            ) if name in metrics))
+
+
 def render_prediction():
     checkpoint = Path(os.environ.get("CSC451_MODEL_PATH", "/models/resnet18.pt"))
+    model_url = os.environ.get("CSC451_MODEL_URL", "")
 
     st.header("Test an image")
     st.write("Upload a dermoscopic JPEG or PNG up to 20 MB.")
     model = None
     try:
+        if model_url and not checkpoint.is_file():
+            download_checkpoint(model_url, checkpoint)
         if checkpoint.is_file():
             stat = checkpoint.stat()
             model = cached_model(str(checkpoint), (stat.st_mtime_ns, stat.st_size))
         else:
             st.info("Mount a trained checkpoint to see predictions. You can still validate an image here.")
     except (OSError, ValueError):
-        st.error("The checkpoint could not be loaded. Check that it came from the CSC 451 training command.")
+        st.error("The checkpoint could not be downloaded or loaded. Check that it came from the CSC 451 "
+                 "training command.")
 
     with st.form("image_input"):
         upload = st.file_uploader("Dermoscopy image", type=["jpg", "jpeg", "png"])
@@ -57,20 +96,7 @@ def render_prediction():
                         for label, score in scores:
                             st.progress(score, text=f"{label} · {score:.1%}")
 
-    with st.expander("About this model"):
-        st.write("The team’s five-class model uses ResNet-18 with 224 × 224 inputs. Image quality "
-                 "and differences between cameras or skin tones can affect how it performs.")
-        if model is None:
-            st.caption("Evaluation scores will appear when a checkpoint with validation metrics is mounted.")
-        else:
-            metrics = getattr(model, "validation_metrics", {}) or {}
-            for name, label in (
-                ("accuracy", "Validation accuracy"),
-                ("macro_f1", "Validation macro-F1"),
-                ("melanoma_recall", "Validation melanoma recall"),
-            ):
-                if name in metrics:
-                    st.write(f"**{label}** {metrics[name]:.1%}")
+    render_about(model)
 
 
 def render_dataset_audit():

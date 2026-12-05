@@ -1,0 +1,79 @@
+{
+  "snapshot": "https://isic-archive.s3.us-east-1.amazonaws.com/snapshots/ISIC_metadata.parquet",
+  "seed": 451,
+  "cleaning_steps": {
+    "archive snapshot rows": 549590,
+    "dermoscopic images": 121744,
+    "diagnosis maps to a project class": 70373,
+    "confirmed by histopathology": 32565,
+    "not keratoacanthoma-type SCC": 32530,
+    "has lesion ID, license and attribution": 27045,
+    "lesion has one consistent diagnosis": 27045,
+    "one image per lesion": 14630,
+    "at most 10 lesions per patient": 14592,
+    "sampled 800 per class": 4000,
+    "downloaded, decoded and at least 224 px": 3998,
+    "exact duplicates removed (file SHA-256)": 3998,
+    "near-duplicates removed (dHash)": 3996
+  },
+  "download_failures": {
+    "smaller than 224 px": 2
+  },
+  "near_duplicate_images_dropped": 2,
+  "mixed_label_near_duplicate_images_dropped": 0,
+  "patients": 1741,
+  "images_without_patient_id": 1726,
+  "class_counts": {
+    "Benign keratosis": 800,
+    "Squamous cell carcinoma": 800,
+    "Basal cell carcinoma": 799,
+    "Benign melanocytic nevus": 799,
+    "Melanoma": 798
+  },
+  "split_counts": {
+    "train": 2782,
+    "test": 615,
+    "val": 599
+  },
+  "class_by_split": {
+    "test": {
+      "Basal cell carcinoma": 125,
+      "Benign keratosis": 121,
+      "Benign melanocytic nevus": 113,
+      "Melanoma": 132,
+      "Squamous cell carcinoma": 124
+    },
+    "train": {
+      "Basal cell carcinoma": 557,
+      "Benign keratosis": 558,
+      "Benign melanocytic nevus": 565,
+      "Melanoma": 561,
+      "Squamous cell carcinoma": 541
+    },
+    "val": {
+      "Basal cell carcinoma": 117,
+      "Benign keratosis": 121,
+      "Benign melanocytic nevus": 121,
+      "Melanoma": 105,
+      "Squamous cell carcinoma": 135
+    }
+  },
+  "licenses": {
+    "CC-BY-NC": 1860,
+    "CC-BY": 1186,
+    "CC-0": 950
+  },
+  "attributions": {
+    "Anonymous": 785,
+    "Memorial Sloan Kettering Cancer Center": 713,
+    "MILK study team": 637,
+    "Hospital Cl\u00ednic de Barcelona": 591,
+    "Hospital Italiano de Buenos Aires": 497,
+    "Sydney Melanoma Diagnostic Center at Royal Prince Alfred Hospital, Pascale Guitera": 239,
+    "ViDIR Group, Department of Dermatology, Medical University of Vienna": 221,
+    "Department of Dermatology, Hospital Cl\u00ednic de Barcelona": 172,
+    "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre": 60,
+    "Sydney Melanoma Diagnostic Center at Royal Prince Alfred Hospital": 46,
+    "Department of Dermatology, University of Athens, Andreas Syggros Hospital of Skin and Venereal Diseases, Alexander Stratigos, Konstantinos Liopyris": 35
+  }
+}

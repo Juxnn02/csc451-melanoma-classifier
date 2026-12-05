@@ -2,6 +2,7 @@
 !Dockerfile
 !requirements.txt
 !*.py
+!model_card.json
 !tests/
 !tests/*.py
 !.streamlit/

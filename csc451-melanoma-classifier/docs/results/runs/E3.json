@@ -1,0 +1,168 @@
+{
+  "settings": {
+    "epochs": 15,
+    "batch_size": 32,
+    "device": "cuda",
+    "seed": 451,
+    "pretrained": true,
+    "fine_tune_layer4": true,
+    "fine_tune_all": false,
+    "baselines": false,
+    "lr": 0.0001,
+    "weight_decay": 0.01,
+    "optimizer": "adamw",
+    "augment": false,
+    "patience": 0,
+    "num_workers": 2
+  },
+  "trainable_parameters": 8396293,
+  "split_counts": {
+    "train": 2782,
+    "val": 599,
+    "test": 615
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 1.1712960273048845,
+      "val_loss": 1.0437043491309395,
+      "accuracy": 0.5709515859766278,
+      "macro_f1": 0.5642147284490484,
+      "melanoma_recall": 0.638095238095238,
+      "seconds": 10.0
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.6008150772085128,
+      "val_loss": 1.0134282525075298,
+      "accuracy": 0.5976627712854758,
+      "macro_f1": 0.5981840486935874,
+      "melanoma_recall": 0.7047619047619048,
+      "seconds": 7.5
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.26913511765937337,
+      "val_loss": 1.051867725853132,
+      "accuracy": 0.5843071786310517,
+      "macro_f1": 0.5770404493149354,
+      "melanoma_recall": 0.6190476190476191,
+      "seconds": 9.3
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.10586925845065621,
+      "val_loss": 1.1216888809840946,
+      "accuracy": 0.5909849749582637,
+      "macro_f1": 0.5899162172397376,
+      "melanoma_recall": 0.6285714285714286,
+      "seconds": 7.1
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.0447677397105567,
+      "val_loss": 1.2027327327776034,
+      "accuracy": 0.5859766277128547,
+      "macro_f1": 0.5830645124740269,
+      "melanoma_recall": 0.6095238095238096,
+      "seconds": 9.6
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.02384475531494399,
+      "val_loss": 1.1912518813335438,
+      "accuracy": 0.6143572621035058,
+      "macro_f1": 0.6121892795734545,
+      "melanoma_recall": 0.6952380952380952,
+      "seconds": 7.3
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.013652212747742939,
+      "val_loss": 1.2580749019358513,
+      "accuracy": 0.5943238731218697,
+      "macro_f1": 0.5897778963963587,
+      "melanoma_recall": 0.7333333333333333,
+      "seconds": 9.3
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.012410856548383415,
+      "val_loss": 1.2708504454719403,
+      "accuracy": 0.6126878130217028,
+      "macro_f1": 0.612062696360169,
+      "melanoma_recall": 0.638095238095238,
+      "seconds": 7.2
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.00718370464039226,
+      "val_loss": 1.2980811715325051,
+      "accuracy": 0.6110183639398998,
+      "macro_f1": 0.6055571549696287,
+      "melanoma_recall": 0.6761904761904762,
+      "seconds": 9.3
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.006073447074747821,
+      "val_loss": 1.339112350061063,
+      "accuracy": 0.5993322203672788,
+      "macro_f1": 0.5949383717359892,
+      "melanoma_recall": 0.6666666666666666,
+      "seconds": 7.8
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.004430083559971975,
+      "val_loss": 1.3547308765389088,
+      "accuracy": 0.5976627712854758,
+      "macro_f1": 0.5929559624676238,
+      "melanoma_recall": 0.6666666666666666,
+      "seconds": 8.8
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.004134611206532253,
+      "val_loss": 1.3363794522213817,
+      "accuracy": 0.6110183639398998,
+      "macro_f1": 0.6051994094443233,
+      "melanoma_recall": 0.6857142857142857,
+      "seconds": 8.2
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.002722996845858146,
+      "val_loss": 1.3552128420847287,
+      "accuracy": 0.6060100166944908,
+      "macro_f1": 0.6017101630849232,
+      "melanoma_recall": 0.6761904761904762,
+      "seconds": 8.3
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.0026569289761567976,
+      "val_loss": 1.3852424440479438,
+      "accuracy": 0.6010016694490818,
+      "macro_f1": 0.5950329464755781,
+      "melanoma_recall": 0.6857142857142857,
+      "seconds": 9.0
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.002604269921393981,
+      "val_loss": 1.3998596347831127,
+      "accuracy": 0.6193656093489148,
+      "macro_f1": 0.6122322766457841,
+      "melanoma_recall": 0.6571428571428571,
+      "seconds": 7.5
+    }
+  ],
+  "best_epoch": 15,
+  "best_validation": {
+    "accuracy": 0.6193656093489148,
+    "macro_f1": 0.6122322766457841,
+    "melanoma_recall": 0.6571428571428571
+  },
+  "train_seconds": 126.7
+}

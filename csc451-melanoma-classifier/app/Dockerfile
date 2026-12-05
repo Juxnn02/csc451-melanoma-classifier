@@ -19,11 +19,13 @@ RUN python -m pip install --no-cache-dir starlette==0.52.1
 RUN useradd --create-home --uid 10001 csc451 \
     && mkdir /data /models \
     && chown csc451:csc451 /models
-COPY *.py ./
+COPY *.py model_card.json ./
 COPY .streamlit/ .streamlit/
 COPY tests/ tests/
 USER csc451
 EXPOSE 8501
+# The app downloads these weights on first start (kept out of git). Override with -e CSC451_MODEL_URL=...
+ENV CSC451_MODEL_URL=https://storage.googleapis.com/csc451-capelo-models/resnet18-skin-lesion.pt
 
 HEALTHCHECK --interval=15s --timeout=4s --start-period=20s --retries=3 \
     CMD ["python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8501/_stcore/health', timeout=3).close()"]

@@ -12,7 +12,7 @@ from torch.utils.data import DataLoader
 
 from labels import CLASS_NAMES
 from model import build_model, load_model
-from train import ReviewedImages, classification_metrics, load_splits
+from train import ReviewedImages, baseline_metrics, classification_metrics, load_splits
 
 
 FINE_TUNED_PREFIXES = ("layer4.", "fc.")
@@ -50,8 +50,18 @@ def _verify_layer4_run(network, initial_weights):
     }
 
 
-def evaluate(checkpoint, manifest, initial_weights=None):
-    splits = load_splits(manifest)
+def per_class_metrics(actual, predicted):
+    from sklearn.metrics import precision_recall_fscore_support
+
+    precision, recall, f1, support = precision_recall_fscore_support(
+        actual, predicted, labels=list(range(len(CLASS_NAMES))), zero_division=0)
+    return {name: {"precision": float(precision[i]), "recall": float(recall[i]), "f1": float(f1[i]),
+                   "support": int(support[i])} for i, name in enumerate(CLASS_NAMES)}
+
+
+def evaluate(checkpoint, manifest, initial_weights=None, predictions=None, baselines=False, fresh=False):
+    # A fresh-data manifest holds only "test" rows, so it skips the train/val class checks.
+    splits = load_splits(manifest, required=() if fresh else ("train", "val"))
     test = splits["test"]
     if {sample.label for sample in test} != set(range(len(CLASS_NAMES))):
         raise ValueError("The test split must contain all five classes.")
@@ -59,7 +69,7 @@ def evaluate(checkpoint, manifest, initial_weights=None):
     verification = _verify_layer4_run(network, initial_weights) if initial_weights else {}
 
     by_class = [[0] * len(CLASS_NAMES) for _ in CLASS_NAMES]
-    actual, predicted = [], []
+    actual, predicted, rows = [], [], []
     top3_hits = 0
     loss = 0.0
     loss_fn = nn.CrossEntropyLoss(reduction="sum")
@@ -68,8 +78,9 @@ def evaluate(checkpoint, manifest, initial_weights=None):
             logits = network(images)
             if not torch.isfinite(logits).all():
                 raise ValueError("The checkpoint produced non-finite test scores.")
-            indices = logits.topk(3, dim=1).indices
+            scores, indices = logits.softmax(dim=1).topk(3, dim=1)
             choices = indices[:, 0].tolist()
+            rows.extend(zip(scores.tolist(), indices.tolist()))
             loss += loss_fn(logits, labels).item()
             top3_hits += indices.eq(labels.unsqueeze(1)).any(dim=1).sum().item()
             batch_labels = labels.tolist()
@@ -77,6 +88,18 @@ def evaluate(checkpoint, manifest, initial_weights=None):
             predicted.extend(choices)
             for label, guess in zip(batch_labels, choices, strict=True):
                 by_class[label][guess] += 1
+
+    if predictions is not None:
+        root = manifest.parent.resolve()
+        with predictions.open("x", encoding="utf-8", newline="") as stream:
+            writer = csv.writer(stream)
+            writer.writerow(("relative_path", "actual", "predicted", "confidence", "top3"))
+            for example, (top_scores, top_indices) in zip(test, rows, strict=True):
+                writer.writerow((
+                    example.path.relative_to(root).as_posix(), CLASS_NAMES[example.label],
+                    CLASS_NAMES[top_indices[0]], f"{top_scores[0]:.4f}",
+                    "; ".join(f"{CLASS_NAMES[i]} {score:.3f}" for i, score in zip(top_indices, top_scores)),
+                ))
 
     return {
         "purpose": "Held-out evaluation on the supplied patient-disjoint manifest",
@@ -89,7 +112,9 @@ def evaluate(checkpoint, manifest, initial_weights=None):
             "correct_top3": top3_hits,
             "top3_accuracy": top3_hits / len(test),
             "confusion_matrix_actual_rows": by_class,
+            "per_class": per_class_metrics(actual, predicted),
         },
+        **({"baselines_on_test": baseline_metrics(splits["train"], test)} if baselines else {}),
         "checkpoint_validation_metrics": network.validation_metrics,
         **verification,
         "total_parameters": sum(parameter.numel() for parameter in network.parameters()),
@@ -105,11 +130,16 @@ def main():
         "--initial-weights", type=Path,
         help="Verify the layer4 pilot against the original ImageNet ResNet-18 weights",
     )
+    parser.add_argument("--predictions", type=Path, help="New CSV of per-image predictions for error analysis")
+    parser.add_argument("--baselines", action="store_true", help="Fit baselines on train, score them on test")
+    parser.add_argument("--fresh", action="store_true", help="Manifest holds only new test images")
     args = parser.parse_args()
     try:
-        if args.output.exists():
-            raise FileExistsError(f"Evaluation output already exists at {args.output}.")
-        report = evaluate(args.checkpoint, args.manifest, args.initial_weights)
+        for path in (args.output, args.predictions):
+            if path is not None and path.exists():
+                raise FileExistsError(f"Evaluation output already exists at {path}.")
+        report = evaluate(args.checkpoint, args.manifest, args.initial_weights,
+                          args.predictions, args.baselines, args.fresh)
         with args.output.open("x", encoding="utf-8") as stream:
             json.dump(report, stream, indent=2)
             stream.write("\n")

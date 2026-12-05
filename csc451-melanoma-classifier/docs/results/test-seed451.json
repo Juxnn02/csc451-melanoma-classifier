@@ -1,0 +1,111 @@
+{
+  "purpose": "Held-out evaluation on the supplied patient-disjoint manifest",
+  "split_counts": {
+    "train": 2782,
+    "val": 599,
+    "test": 615
+  },
+  "class_names": [
+    "Melanoma",
+    "Basal cell carcinoma",
+    "Squamous cell carcinoma",
+    "Benign melanocytic nevus",
+    "Benign keratosis"
+  ],
+  "holdout": {
+    "accuracy": 0.6195121951219512,
+    "macro_f1": 0.6190744247637994,
+    "melanoma_recall": 0.6212121212121212,
+    "loss": 1.2147272582945785,
+    "correct_top1": 381,
+    "correct_top3": 587,
+    "top3_accuracy": 0.9544715447154472,
+    "confusion_matrix_actual_rows": [
+      [
+        82,
+        7,
+        7,
+        23,
+        13
+      ],
+      [
+        1,
+        71,
+        33,
+        2,
+        18
+      ],
+      [
+        1,
+        12,
+        90,
+        1,
+        20
+      ],
+      [
+        27,
+        3,
+        1,
+        72,
+        10
+      ],
+      [
+        10,
+        9,
+        21,
+        15,
+        66
+      ]
+    ],
+    "per_class": {
+      "Melanoma": {
+        "precision": 0.6776859504132231,
+        "recall": 0.6212121212121212,
+        "f1": 0.6482213438735178,
+        "support": 132
+      },
+      "Basal cell carcinoma": {
+        "precision": 0.696078431372549,
+        "recall": 0.568,
+        "f1": 0.6255506607929515,
+        "support": 125
+      },
+      "Squamous cell carcinoma": {
+        "precision": 0.5921052631578947,
+        "recall": 0.7258064516129032,
+        "f1": 0.6521739130434783,
+        "support": 124
+      },
+      "Benign melanocytic nevus": {
+        "precision": 0.6371681415929203,
+        "recall": 0.6371681415929203,
+        "f1": 0.6371681415929203,
+        "support": 113
+      },
+      "Benign keratosis": {
+        "precision": 0.5196850393700787,
+        "recall": 0.5454545454545454,
+        "f1": 0.532258064516129,
+        "support": 121
+      }
+    }
+  },
+  "baselines_on_test": {
+    "majority_class": {
+      "accuracy": 0.183739837398374,
+      "macro_f1": 0.06208791208791209,
+      "melanoma_recall": 0.0
+    },
+    "logistic_regression": {
+      "accuracy": 0.36097560975609755,
+      "macro_f1": 0.36142697169638266,
+      "melanoma_recall": 0.32575757575757575
+    }
+  },
+  "checkpoint_validation_metrics": {
+    "accuracy": 0.664440734557596,
+    "macro_f1": 0.6614676450823829,
+    "melanoma_recall": 0.7619047619047619
+  },
+  "total_parameters": 11179077
+}

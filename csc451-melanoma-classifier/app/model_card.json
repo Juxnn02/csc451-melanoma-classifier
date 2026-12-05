@@ -1,0 +1,5 @@
+{
+  "trained_on": "3,996 histopathology-confirmed dermoscopic images from the ISIC Archive in five balanced classes (melanoma, basal cell carcinoma, squamous cell carcinoma, benign nevus, seborrheic keratosis), split by patient into 2,782 training, 599 validation and 615 test images. ImageNet ResNet-18, fully fine-tuned with augmentation.",
+  "test_score": "Macro-F1 0.63, accuracy 63.7%, melanoma recall 67.4% and top-3 accuracy 96.6% on the 615 held-out test images. Across three training seeds: macro-F1 0.61 ± 0.03. For comparison, logistic regression on pixels scores 0.36 and always guessing one class scores 0.06.",
+  "weakness": "About one melanoma in five is scored as a benign nevus (28 of 132 test melanomas), and seborrheic keratosis is the weakest class (49% recall). It was trained only on dermoscopic images, mostly from fair-skinned patients, so phone photos and darker skin tones are not reliable."
+}

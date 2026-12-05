@@ -1,0 +1,2 @@
+final configuration: E5 (--lr 0.0001 --epochs 15 --weight-decay 0.01 --optimizer adamw --fine-tune-all --augment)
+deployed checkpoint: seed 453 (best validation macro-F1 of the three seeds)

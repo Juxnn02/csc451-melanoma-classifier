@@ -22,6 +22,20 @@ class AppTests(unittest.TestCase):
         self.assertEqual(page.button[0].label, "Check image")
         self.assertFalse(page.get("progress"))
 
+    def test_downloads_missing_checkpoint_from_model_url(self):
+        import torch
+        from model import build_model, make_checkpoint
+
+        with tempfile.TemporaryDirectory() as folder:
+            source = Path(folder) / "published.pt"
+            torch.save(make_checkpoint(build_model(), validation_metrics={"macro_f1": 0.5}), source)
+            target = Path(folder) / "models" / "resnet18.pt"
+            with patch.dict(os.environ, {"CSC451_MODEL_PATH": str(target), "CSC451_MODEL_URL": source.as_uri()}):
+                page = AppTest.from_file(str(APP), default_timeout=30).run()
+            self.assertTrue(target.is_file())
+        self.assertFalse(page.exception)
+        self.assertEqual(page.button[0].label, "Classify image")
+
     def test_dataset_audit_displays_manifest_counts(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)

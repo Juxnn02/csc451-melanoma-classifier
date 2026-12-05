@@ -64,11 +64,15 @@ class TrainingTests(unittest.TestCase):
         self.addCleanup(torch.set_num_threads, threads)
         train(argparse.Namespace(
             manifest=self.manifest, output=output, history=history, device="cpu", seed=451,
-            batch_size=5, epochs=1, pretrained=False, fine_tune_layer4=False, baselines=False,
+            batch_size=5, epochs=2, pretrained=False, fine_tune_layer4=False, fine_tune_all=False,
+            baselines=False, lr=1e-4, weight_decay=0.01, optimizer="sgd", augment=True, patience=1,
+            num_workers=0,
         ))
         run = json.loads(history.read_text(encoding="utf-8"))
-        self.assertEqual(run["best_epoch"], 1)
+        self.assertIn(run["best_epoch"], (1, 2))
         self.assertGreater(run["epochs"][0]["train_loss"], 0)
+        self.assertEqual(run["settings"]["optimizer"], "sgd")
+        self.assertGreaterEqual(run["train_seconds"], 0)
         with Image.open(self.root / "val_0.png") as sample:
             results = predict(load_model(output), sample)
         self.assertEqual(len(results), 3)
