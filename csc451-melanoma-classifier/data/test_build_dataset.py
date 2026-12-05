@@ -73,5 +73,19 @@ class FreshTopUpTests(unittest.TestCase):
         self.assertEqual(sorted(picked.isic_id), ["I1", "I3", "I4"])
 
 
+class LabelAuditTests(unittest.TestCase):
+    def test_live_audit_flags_a_relabelled_record(self):
+        from label_agreement import live_audit
+
+        sheet = pd.DataFrame({"isic_id": ["A", "B"], "diagnosis_3": ["Nevus", "Melanoma, NOS"]})
+        live = {"A": "Nevus", "B": "Melanoma in situ"}
+        report = live_audit(sheet, get=lambda url: {"metadata": {
+            "clinical": {"diagnosis_3": live[url.rstrip("/").split("/")[-1]], "diagnosis_confirm_type": "histopathology"},
+            "acquisition": {"image_type": "dermoscopic"}}})
+        self.assertEqual(report["class_agreement"], 0.5)
+        self.assertEqual(report["changed"], ["B"])
+        self.assertEqual(report["still_histopathology"], 1.0)
+
+
 if __name__ == "__main__":
     unittest.main()

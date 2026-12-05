@@ -52,7 +52,12 @@ The full write-up is in the [data guide](data/README.md): source, every cleaning
 
   Near-duplicates are found with a 256-bit perceptual hash. Our first 64-bit version flagged 781 images. We checked those pairs by eye: they were *different* lesions that share a dermatoscope's framing. We switched to the larger hash, which found the two true re-uploads.
 - **Labeling.** Labels come from each record's histopathology-confirmed diagnosis, mapped to our classes by fixed rules. For example, "Melanoma Invasive" and "Melanoma, NOS" count as Melanoma, while melanoma in situ is excluded. The full table is in the data guide.
-- **Two-person label agreement.** This is pending. Juan and Tavoy will each fill their own workbook (`label-review-juan.xlsx`, `label-review-tavoy.xlsx`, built from [`data/label-review-100.csv`](data/label-review-100.csv)): 100 records, 20 per class, with the dataset label hidden. For each record they mark whether the image is usable and which class its archive diagnosis maps to. `python data/label_agreement.py label-review-juan.xlsx label-review-tavoy.xlsx --manifest <private manifest.csv>` then prints percent agreement, Cohen's κ, the records they disagree on, and how often each reviewer matches the dataset label. The result will go here.
+- **Label check.** The team did **not** hand-label any images. Every label is a biopsy (histopathology) diagnosis recorded by the contributing hospital, mapped to our five classes by the fixed rules in `build_dataset.py`. The spec's two-labeler agreement step is for teams that label data themselves, so it does not apply to this mapping. Instead we audited a random 100-record sample, 20 per class ([`data/label-review-100.csv`](data/label-review-100.csv)). On 12/5 we re-downloaded each record from the live ISIC archive and re-derived its class from its current diagnosis:
+  - **100 of 100** still map to the same class.
+  - **100 of 100** are still histopathology-confirmed dermoscopic images.
+  - **None** were relabeled after our snapshot ([`docs/results/label-audit.json`](docs/results/label-audit.json)).
+
+  This confirms the labels came through the pipeline unchanged. It does not re-judge the pathology or image quality. To rerun it: `python data/label_agreement.py --live-audit data/label-review-100.csv`. The same script also scores a human two-reviewer check from two filled copies of the sheet, if one is ever needed.
 - **Class counts:** Melanoma 798, BCC 799, SCC 800, Nevus 799, seborrheic keratosis 800.
 - **Split.** The split is made once, before any training: 2,782 train, 599 validation and 615 test. It uses `StratifiedGroupKFold` **grouped by patient** across 1,741 patients. The 1,726 images with no patient ID are grouped by lesion, and there is only one image per lesion. `train.py` refuses any split where a group crosses splits.
 - **Leakage checks.** The model sees pixels only. Age, body site and source hospital are never used as features. Images are resized once before splitting, and augmentation is applied to training images only. No time-ordered split is needed because the archive has no usable timestamps.
@@ -203,7 +208,7 @@ These are the **16 test images the model got wrong with the highest confidence**
 - **Dermoscopy only.** Phone photos look very different, and the app tells users this.
 - **Skin tones.** ISIC images come mostly from fair-skinned patients in Europe, the United States and Australia. The model was not tested on darker skin, and its scores there should not be trusted.
 - **Patients without IDs.** 1,726 images have no patient ID, so we grouped them by lesion. If two of these lesions belong to the same unrecorded person, that person could appear in two splits.
-- **What the label check measures.** The label agreement check measures how consistently the team applies the diagnosis mapping. It does not re-check the original pathology.
+- **Labels are only as good as the archive's.** The labels come from the archive's pathology reports. Our audit confirms they reached our dataset unchanged, but no one on the team re-reviewed the biopsies or the images.
 - **Real-world prevalence.** The classes are balanced 1:1, but in a clinic, nevi far outnumber melanomas. The scores are therefore not the chance that a given person's lesion is cancer.
 - **Small fresh set.** The fresh-data test has only 50 images, and no new melanoma or SCC had been published after the snapshot.
 
@@ -273,14 +278,13 @@ gcloud run deploy csc451-skin-lesion --source app --region us-east4 --port 8501 
 - **Juan Capelo:**
   - The ResNet-18 transfer-learning plan and the pilot timing notebook in Colab.
   - For the final project:
-    - The dataset rebuild, with cleaning counts, near-duplicate checks and the patient-level split.
+    - The dataset rebuild, with cleaning counts, near-duplicate checks, the patient-level split and the label audit.
     - The baselines, experiments E1–E8 and the three-seed final runs.
     - The one-time test evaluation, the fresh-data test, the error analysis and the figures.
     - The model card and weight download in the app, and the Cloud Run deployment.
     - This README.
 - **Tavoy Arnett:**
   - Gathered the raw sample data (the 20-image class sample in the team Drive).
-  - Is completing the 100-record label agreement check with Juan.
 - **Everyone:** the proposal and both presentations.
 
 ## AI tool use

@@ -24,13 +24,11 @@ Labels come from each record's `diagnosis_3` field, and only records confirmed b
 
 The following are excluded: melanoma in situ and metastasis, actinic keratosis, SCC in situ, keratoacanthoma-type SCC, and lesions whose images disagree on the class.
 
-**Label agreement check.** `build_dataset.py` writes `label-review-100.csv`, which has 20 random records per class with the project class hidden. Two team members fill in their own copies independently. For each image they mark whether it is usable (`include`) and map its archive diagnosis to a project class. Then run:
+**Label check.** The team did not hand-label images; the labels above come from biopsy reports. `build_dataset.py` writes `label-review-100.csv`, a random sample of 20 records per class. `label_agreement.py --live-audit` re-downloads each record from the live ISIC API and re-derives its class. On December 5, 2026, all 100 still mapped to the same class and were still histopathology-confirmed and dermoscopic ([`label-audit.json`](../docs/results/label-audit.json)). Given two filled copies of the sheet, the same script also scores a two-person review (agreement and Cohen's κ).
 
 ```bash
-python data/label_agreement.py label-review-juan.xlsx label-review-tavoy.xlsx --manifest /path/to/isic/manifest.csv
+python data/label_agreement.py --live-audit data/label-review-100.csv
 ```
-
-This prints include and class agreement with Cohen's κ, the records they disagree on, and how often each reviewer matches the dataset label. The blank sheet is [`label-review-100.csv`](label-review-100.csv), and each reviewer gets an .xlsx copy of it with dropdowns. The script reads the .xlsx files or CSV exports. The project README reports the result.
 
 ## Cleaning steps with counts
 

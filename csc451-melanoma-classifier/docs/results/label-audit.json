@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-05",
+  "method": "Each record in data/label-review-100.csv was re-downloaded from https://api.isic-archive.com/api/v2/images/<id>/ and its current diagnosis_3 was mapped with the same class rules; reproduce with python data/label_agreement.py --live-audit data/label-review-100.csv",
+  "records": 100,
+  "records_per_class": {
+    "Squamous cell carcinoma": 20,
+    "Benign melanocytic nevus": 20,
+    "Benign keratosis": 20,
+    "Basal cell carcinoma": 20,
+    "Melanoma": 20
+  },
+  "class_agreement_snapshot_vs_live": 1.0,
+  "still_histopathology_confirmed": 1.0,
+  "still_dermoscopic": 1.0,
+  "keratoacanthoma_type": 0,
+  "changed": []
+}
