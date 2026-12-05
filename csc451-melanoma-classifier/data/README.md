@@ -27,10 +27,10 @@ The following are excluded: melanoma in situ and metastasis, actinic keratosis, 
 **Label agreement check.** `build_dataset.py` writes `label-review-100.csv`, which has 20 random records per class with the project class hidden. Two team members fill in their own copies independently. For each image they mark whether it is usable (`include`) and map its archive diagnosis to a project class. Then run:
 
 ```bash
-python data/label_agreement.py juan.csv tavoy.csv --manifest /path/to/isic/manifest.csv
+python data/label_agreement.py label-review-juan.xlsx label-review-tavoy.xlsx --manifest /path/to/isic/manifest.csv
 ```
 
-This prints include and class agreement with Cohen's κ, the records they disagree on, and how often each reviewer matches the dataset label. The blank sheet is [`label-review-100.csv`](label-review-100.csv); each reviewer saves their own copy as CSV. The project README reports the result.
+This prints include and class agreement with Cohen's κ, the records they disagree on, and how often each reviewer matches the dataset label. The blank sheet is [`label-review-100.csv`](label-review-100.csv), and each reviewer gets an .xlsx copy of it with dropdowns. The script reads the .xlsx files or CSV exports. The project README reports the result.
 
 ## Cleaning steps with counts
 

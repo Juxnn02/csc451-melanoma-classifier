@@ -37,12 +37,14 @@ def agreement(first: pd.DataFrame, second: pd.DataFrame, manifest: pd.DataFrame 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("first", help="Reviewer A's filled copy of label-review-100.csv")
+    parser.add_argument("first", help="Reviewer A's filled copy (label-review-*.xlsx or a CSV)")
     parser.add_argument("second", help="Reviewer B's filled copy")
     parser.add_argument("--manifest", help="Dataset manifest.csv, to compare with the dataset labels")
     args = parser.parse_args()
     manifest = pd.read_csv(args.manifest) if args.manifest else None
-    for name, value in agreement(pd.read_csv(args.first), pd.read_csv(args.second), manifest).items():
+    def read(path):  # the reviewers fill the .xlsx copies; a CSV export works too
+        return pd.read_excel(path, sheet_name="Review") if path.endswith(".xlsx") else pd.read_csv(path)
+    for name, value in agreement(read(args.first), read(args.second), manifest).items():
         print(f"{name}: {value:.1%}" if isinstance(value, float) else f"{name}: {value}")
 
 
