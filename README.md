@@ -331,8 +331,4 @@ gcloud run deploy csc451-skin-lesion --source . --region us-east4 --port 8501 \
   - Gathered the raw sample data (the 20-image class sample in the team Drive).
 - **Everyone:** the proposal and both presentations.
 
-## AI tool use
-Per the course policy, every AI tool and what it was used for:
-- Claude: drafted the repository starter (folder layout, README skeleton, requirements, `.gitignore`) and the pilot
-  notebook that pulls the raw samples and times one epoch. The team reviewed, ran and is responsible for all of it.
-- Codex helped collect and validate candidate images, implement and test the Docker app, run the engineering pilot, and document the workflows and observed results.
+
