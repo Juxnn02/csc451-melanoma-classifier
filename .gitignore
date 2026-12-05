@@ -17,9 +17,16 @@ checkpoints/
 *.key
 .streamlit/secrets.toml
 
+# Local working folders (course starter)
+data/
+outputs/
+project_files/
+models/
+
 # Python / notebooks
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .venv/
 venv/
+.DS_Store

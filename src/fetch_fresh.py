@@ -8,7 +8,7 @@ Few images are published each month, so each class is topped up to --per-class w
 images that were never part of the 4,000-image collection (new patients and lesions).
 
   OUTPUT/images/ISIC_*.jpg   OUTPUT/fresh.csv (split = test)   OUTPUT/fresh-manifest.csv
-Evaluate with:  python app/evaluate.py --fresh --manifest OUTPUT/fresh.csv ...
+Evaluate with:  python src/evaluate.py --fresh --manifest OUTPUT/fresh.csv ...
 """
 
 import argparse

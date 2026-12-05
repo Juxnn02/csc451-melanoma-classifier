@@ -1,0 +1,8 @@
+**
+!Dockerfile
+!app/requirements.txt
+!app/app.py
+!app/model_card.json
+!src/*.py
+!tests/*.py
+!.streamlit/config.toml

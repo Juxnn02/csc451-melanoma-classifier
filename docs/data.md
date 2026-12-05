@@ -1,6 +1,6 @@
 # Data collection, cleaning and splits
 
-The dataset is **3,996 dermoscopic images in five classes**, built from raw ISIC Archive records by [`build_dataset.py`](build_dataset.py). The archive supplies each image's histopathology-confirmed diagnosis, and the team mapped those diagnoses to the project classes. No ready-made benchmark split or label file is used. The images stay in private storage (the team Google Drive). Only the scripts and summary counts are in this repo.
+The dataset is **3,996 dermoscopic images in five classes**, built from raw ISIC Archive records by [`build_dataset.py`](../src/build_dataset.py). The archive supplies each image's histopathology-confirmed diagnosis, and the team mapped those diagnoses to the project classes. No ready-made benchmark split or label file is used. The images stay in private storage (the team Google Drive). Only the scripts and summary counts are in this repo.
 
 ## Source and provenance
 
@@ -24,10 +24,10 @@ Labels come from each record's `diagnosis_3` field, and only records confirmed b
 
 The following are excluded: melanoma in situ and metastasis, actinic keratosis, SCC in situ, keratoacanthoma-type SCC, and lesions whose images disagree on the class.
 
-**Label check.** The team did not hand-label images; the labels above come from biopsy reports. `build_dataset.py` writes `label-review-100.csv`, a random sample of 20 records per class. `label_agreement.py --live-audit` re-downloads each record from the live ISIC API and re-derives its class. On December 5, 2026, all 100 still mapped to the same class and were still histopathology-confirmed and dermoscopic ([`label-audit.json`](../docs/results/label-audit.json)). Given two filled copies of the sheet, the same script also scores a two-person review (agreement and Cohen's κ).
+**Label check.** The team did not hand-label images; the labels above come from biopsy reports. `build_dataset.py` writes `label-review-100.csv`, a random sample of 20 records per class. `label_agreement.py --live-audit` re-downloads each record from the live ISIC API and re-derives its class. On December 5, 2026, all 100 still mapped to the same class and were still histopathology-confirmed and dermoscopic ([`label-audit.json`](results/label-audit.json)). Given two filled copies of the sheet, the same script also scores a two-person review (agreement and Cohen's κ).
 
 ```bash
-python data/label_agreement.py --live-audit data/label-review-100.csv
+python src/label_agreement.py --live-audit docs/label-review-100.csv
 ```
 
 ## Cleaning steps with counts
@@ -74,18 +74,18 @@ All counts are produced by `build_dataset.py` (written to `cleaning-report.json`
 
 ## Fresh test set
 
-[`fetch_fresh.py`](fetch_fresh.py) runs after training. It applies the same filters and class mapping to two sources:
+[`fetch_fresh.py`](../src/fetch_fresh.py) runs after training. It applies the same filters and class mapping to two sources:
 
 - **Images published to the ISIC Archive after the March 9 snapshot.** The script pages through the live API (328 pages) and found 20: 10 seborrheic keratoses, 7 BCCs and 3 nevi. No new melanomas or SCCs had been published.
 - **Archive images that were never part of the 4,000-image collection.** These fill each class up to 10, giving 30 more.
 
-None of the 50 images comes from a patient or lesion already in the dataset, and all are resized the same way as the training images. The results are in the project README and in [`docs/results/fresh.json`](../docs/results/fresh.json).
+None of the 50 images comes from a patient or lesion already in the dataset, and all are resized the same way as the training images. The results are in the project README and in [`docs/results/fresh.json`](results/fresh.json).
 
 ## Reproduce
 
 ```bash
-python data/build_dataset.py --output /content/isic   # about 6 minutes in Colab; needs ~0.1 GB
-python data/fetch_fresh.py --output /content/fresh --training-manifest /content/isic/manifest.csv   # after training
+python src/build_dataset.py --output /content/isic   # about 6 minutes in Colab; needs ~0.1 GB
+python src/fetch_fresh.py --output /content/fresh --training-manifest /content/isic/manifest.csv   # after training
 ```
 
-The older [`prepare_pilot.py`](prepare_pilot.py) and [`restore_collection.py`](restore_collection.py) reproduce the November 250-image engineering pilot from the team's private candidate manifest ([pilot report](../docs/pilot-results.md)).
+The older [`prepare_pilot.py`](../src/prepare_pilot.py) and [`restore_collection.py`](../src/restore_collection.py) reproduce the November 250-image engineering pilot from the team's private candidate manifest ([pilot report](pilot-results.md)).

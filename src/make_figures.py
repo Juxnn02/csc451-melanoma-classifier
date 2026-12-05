@@ -1,6 +1,6 @@
 """Draw the README figures from the saved training histories and the one test evaluation.
 
-python docs/make_figures.py --runs docs/results/runs --evaluation docs/results/test-seed451.json --out docs/figures
+python src/make_figures.py --runs docs/results/runs --evaluation docs/results/test-seed453.json --out docs/figures
 """
 
 import argparse

@@ -1,13 +1,15 @@
 import json
 import os
 import shutil
+import sys
 from pathlib import Path
 from urllib.request import urlopen
 
 import streamlit as st
 
-from dataset import audit_dataset
-from model import decode_image, load_model, predict
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))  # model code is shared with training in src/
+from dataset import audit_dataset  # noqa: E402
+from model import decode_image, load_model, predict  # noqa: E402
 
 
 MODEL_CARD = Path(__file__).with_name("model_card.json")

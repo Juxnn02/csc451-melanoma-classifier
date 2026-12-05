@@ -1,4 +1,4 @@
-"""Check the labels of the 100-record review sample (data/label-review-100.csv).
+"""Check the labels of the 100-record review sample (docs/label-review-100.csv).
 
 --live-audit re-downloads each record from the live ISIC API and re-derives its class from the
 current diagnosis, to confirm the snapshot labels are still the archive's histopathology labels.

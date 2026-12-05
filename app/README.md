@@ -4,10 +4,10 @@ Use this app to audit the local candidate collection, test image uploads, and ru
 
 ## Build and open
 
-Run these commands from the project folder containing `app/`, with Docker Desktop running.
+Run these commands from the repo root, with Docker Desktop running.
 
 ```powershell
-docker build -t csc451-test ./app
+docker build -t csc451-test .
 docker run --rm -p 127.0.0.1:8501:8501 csc451-test
 ```
 
@@ -17,14 +17,14 @@ docker run --rm -p 127.0.0.1:8501:8501 csc451-test
 
 ## Mount the collection privately
 
-Set the path to the private folder containing `manifest.csv` and `images/`. Replace the example path with the location of your private copy. The [data guide](../data/README.md) shows how to restore it from the team manifest.
+Set the path to the private folder containing `manifest.csv` and `images/`. Replace the example path with the location of your private copy. The [data guide](../docs/data.md) shows how to restore it from the team manifest.
 
 ```powershell
 $dataDir = (Resolve-Path 'C:\path\to\private\isic-dermoscopy-4000').Path
 docker run --rm -p 127.0.0.1:8501:8501 --mount "type=bind,source=$dataDir,target=/data,readonly" csc451-test
 ```
 
-Keep the candidate collection in private storage while the course's source and consent requirements are being resolved. The image build context is `app/` and contains application code, configuration, and tests.
+Keep the candidate collection in private storage while the course's source and consent requirements are being resolved. The image is built from the repo root, and `.dockerignore` lets in only the app, the `src/` code, the Streamlit settings, and the tests.
 
 ## Train and load a checkpoint
 
@@ -41,7 +41,7 @@ Train from the project folder using a writable checkpoint directory. Stop the ea
 
 ```powershell
 $modelsDir = (New-Item -ItemType Directory -Force 'C:\path\to\private\csc451-models').FullName
-docker run --rm --mount "type=bind,source=$dataDir,target=/data,readonly" --mount "type=bind,source=$modelsDir,target=/models" csc451-test python train.py --manifest /data/reviewed.csv --output /models/resnet18.pt --history /models/run.json --epochs 1 --baselines
+docker run --rm --mount "type=bind,source=$dataDir,target=/data,readonly" --mount "type=bind,source=$modelsDir,target=/models" csc451-test python src/train.py --manifest /data/reviewed.csv --output /models/resnet18.pt --history /models/run.json --epochs 1 --baselines
 docker run --rm -p 127.0.0.1:8501:8501 --mount "type=bind,source=$dataDir,target=/data,readonly" --mount "type=bind,source=$modelsDir,target=/models,readonly" csc451-test
 ```
 
@@ -53,15 +53,15 @@ The [pilot report](../docs/pilot-results.md) records the actual CPU run. The pre
 
 ```powershell
 $pilotDir = 'C:\path\to\private\csc451-pilot'
-python data/prepare_pilot.py --source $dataDir --output $pilotDir
+python src/prepare_pilot.py --source $dataDir --output $pilotDir
 $modelsDir = Join-Path $pilotDir 'models'
-docker run --rm -e TORCH_HOME=/models/torch-cache --mount "type=bind,source=$pilotDir,target=/data,readonly" --mount "type=bind,source=$modelsDir,target=/models" csc451-test python train.py --manifest /data/pilot-split.csv --output /models/resnet18.pt --history /models/run.json --epochs 3 --batch-size 16 --seed 451 --device cpu --pretrained --fine-tune-layer4 --baselines
+docker run --rm -e TORCH_HOME=/models/torch-cache --mount "type=bind,source=$pilotDir,target=/data,readonly" --mount "type=bind,source=$modelsDir,target=/models" csc451-test python src/train.py --manifest /data/pilot-split.csv --output /models/resnet18.pt --history /models/run.json --epochs 3 --batch-size 16 --seed 451 --device cpu --pretrained --fine-tune-layer4 --baselines
 ```
 
 The training command selects a checkpoint using validation macro-F1 and melanoma recall. Evaluate the saved checkpoint on the held-out split once.
 
 ```powershell
-docker run --rm --network none --mount "type=bind,source=$pilotDir,target=/data,readonly" --mount "type=bind,source=$modelsDir,target=/models" csc451-test python evaluate.py --checkpoint /models/resnet18.pt --manifest /data/pilot-split.csv --output /models/holdout.json --initial-weights /models/torch-cache/hub/checkpoints/resnet18-f37072fd.pth
+docker run --rm --network none --mount "type=bind,source=$pilotDir,target=/data,readonly" --mount "type=bind,source=$modelsDir,target=/models" csc451-test python src/evaluate.py --checkpoint /models/resnet18.pt --manifest /data/pilot-split.csv --output /models/holdout.json --initial-weights /models/torch-cache/hub/checkpoints/resnet18-f37072fd.pth
 ```
 
 Start the app with the read-only dataset and model mounts above. Use the chosen private models folder or ask a teammate for the existing `resnet18.pt` pilot checkpoint.
@@ -69,6 +69,6 @@ Start the app with the read-only dataset and model mounts above. Use the chosen 
 ## Run tests
 
 ```powershell
-docker run --rm --network none csc451-test python -m unittest discover -s tests -v
-python -m unittest discover -s data -p test_restore_collection.py -v
+docker run --rm --network none csc451-test python -m unittest -v
+python -m unittest   # same tests outside Docker, from the repo root
 ```

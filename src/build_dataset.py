@@ -33,7 +33,7 @@ SHORT_SIDE = 256               # the trainer's Resize(256) + CenterCrop(224) the
 # 16x16 dHash distance (of 256 bits) treated as the same picture. On this collection the
 # closest distinct lesions sit at 9+ bits (similar vignettes and framing), re-uploads at 0.
 NEAR_DUPLICATE_BITS = 8
-# Project class <- exact archive diagnosis_3 terms (see data/README.md).
+# Project class <- exact archive diagnosis_3 terms (see docs/data.md).
 CLASS_TERMS = {
     "Melanoma": {"Melanoma Invasive", "Melanoma, NOS"},
     "Basal cell carcinoma": {"Basal cell carcinoma"},
