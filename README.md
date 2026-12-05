@@ -330,5 +330,3 @@ gcloud run deploy csc451-skin-lesion --source . --region us-east4 --port 8501 \
 - **Tavoy Arnett:**
   - Gathered the raw sample data (the 20-image class sample in the team Drive).
 - **Everyone:** the proposal and both presentations.
-
-
