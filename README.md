@@ -12,7 +12,7 @@
 | ☑ | Proposal, repo, 20 raw samples, pilot timing (Wed 11/04) |
 | ☑ | Progress presentation (Wed 11/18) |
 | ☑ | Training: the November pilot, then the final runs on 12/4 after the leakage check found the pilot split could not be shown to be patient-disjoint (the one exception the timeline allows) |
-| ☐ | Final presentation + live demo (Mon 12/7) |
+| ☑ | Final presentation + live demo (Mon 12/7) |
 
 ## What is in this repo
 
