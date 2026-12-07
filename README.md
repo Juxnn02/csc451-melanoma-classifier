@@ -43,6 +43,7 @@ csc451-melanoma-classifier/
 │   ├── requirements.txt              packages the app needs (plus CPU PyTorch)
 │   └── README.md                     running the app and training inside Docker
 ├── docs/
+│   ├── CSC_451_Presentation.pptx     the final presentation slides
 │   ├── data.md                       the data guide: sources, cleaning counts, labels, splits
 │   ├── label-review-100.csv          the 100-record label-check sample
 │   ├── figures/                      the figures in this README
